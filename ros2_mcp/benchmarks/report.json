@@ -1,0 +1,4067 @@
+{
+  "version": "2.0.0",
+  "config_version": "2.0.0",
+  "config_sha256": "066dbc7103ed1a6baaa8cee87975505a74a4a48f414992bd62f8abd4672b7475",
+  "manifest_sha256": "8e8b52450bb0d4d5c21a5da54ffc1169304be9afd8089d5513f5c4b233218b9c",
+  "interfaces_checked": 13,
+  "StrictFakeAimdkMsgs": "PASS",
+  "LIVE_GRAPH_VERIFIED": "NOT_RUN",
+  "HARDWARE_ACCEPTANCE": "NOT_RUN",
+  "VIBRATION_PSD_CALIBRATION": "NOT_RUN",
+  "summary": {
+    "scenario_count": 20,
+    "all_completed": true,
+    "total_deadzone_violations": 0,
+    "rollcam_deadzone_violation_rate_pct": 0.0,
+    "naive_deadzone_violation_rate_pct": 44.28,
+    "total_collision_violations": 0,
+    "total_clearance_margin_violations": 0,
+    "safety_corridor_threshold_m": 0.28,
+    "min_clearance_across_all_m": 0.32,
+    "max_frame_step_across_all_m": 0.01299,
+    "mean_tracking_rmse_m": 0.01425,
+    "max_tracking_rmse_m": 0.0196,
+    "max_cmd_integration_rmse_m": 0.0,
+    "mean_compile_ms": 4.096,
+    "max_compile_ms": 5.615,
+    "max_watchdog_gap_ms": 20.0,
+    "mean_cruise_linear_jerk_rms": 0.936,
+    "naive_mean_cruise_linear_jerk_rms": 0.258,
+    "mean_full_frame_linear_jerk_rms": 76.038,
+    "naive_mean_full_frame_linear_jerk_rms": 0.234,
+    "mean_linear_jerk_rms": 0.936,
+    "naive_mean_linear_jerk_rms": 0.258,
+    "mean_vertical_jerk_rms": 0.661,
+    "simulated_gimbal_isolation_db": 24.9,
+    "mean_gimbal_isolation_db": 24.9,
+    "q1_degraded_scenarios_verified": 2
+  },
+  "scenarios": [
+    {
+      "duration_s": 10.7,
+      "sample_count": 536,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.012993728904937935,
+      "tracking_rmse_m": 0.015963213653984277,
+      "cmd_integration_rmse_m": 1.1915983294669722e-15,
+      "peak_linear_vel_mps": 0.6496885894125004,
+      "peak_angular_vel_rps": 0.4449921845291099,
+      "cruise_linear_jerk_rms": 0.723249053037336,
+      "cruise_peak_linear_jerk": 4.044433593749855,
+      "full_frame_linear_jerk_rms": 84.15895125540374,
+      "full_frame_peak_linear_jerk": 803.0452986238498,
+      "linear_jerk_rms": 0.723249053037336,
+      "peak_linear_jerk": 4.044433593749855,
+      "vertical_jerk_rms": 0.03992265601431226,
+      "raw_imu_rms_mean": 0.14202503050372528,
+      "gimbal_residual_rms_mean": 0.007816762157152072,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.723249053037336,
+        "full_rms": 84.15895125540374,
+        "peak": 803.0452986238498,
+        "cruise_peak": 4.044433593749855
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 2.0922783920905554,
+          "full_rms": 47.47296433086475,
+          "peak": 550.8274707031251,
+          "cruise_peak": 4.044433593749855
+        },
+        "lateral": {
+          "cruise_rms": 0.1222960423828107,
+          "full_rms": 69.49060400146436,
+          "peak": 803.0459464882233,
+          "cruise_peak": 0.26897520988278245
+        },
+        "angular": {
+          "cruise_rms": 0.08376441259096636,
+          "full_rms": 47.59630411059204,
+          "peak": 550.0314701974133,
+          "cruise_peak": 0.18422959581015919
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.7048967671139909,
+        "full_rms": 84.158341160267,
+        "peak": 803.0459464882233,
+        "cruise_peak": 4.044433593749855
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.0496390275657177,
+      "scenario_id": "S01_hero_dolly_orbit",
+      "category": "手冲咖啡主镜",
+      "prompt": "低机位推进到咖啡杯，缓升1米环绕120°定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "dolly_in(target='coffee_cup', dist=1.68->1.14m, h=0.54->0.54m, dur=2.9s) |> orbit_crane(target='coffee_cup', r=1.46m, arc=120deg, h=0.54->1.00m, dur=3.9s)",
+      "compile_ms": 5.232,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.49402985074626865,
+      "naive_cruise_linear_jerk_rms": 0.21409491910564324,
+      "naive_full_frame_linear_jerk_rms": 0.20166634243944148,
+      "naive_linear_jerk_rms": 0.21409491910564324,
+      "naive_peak_linear_jerk": 0.5291568533696833
+    },
+    {
+      "duration_s": 9.18,
+      "sample_count": 460,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.3267721938453756,
+      "max_frame_step_m": 0.012993884035870535,
+      "tracking_rmse_m": 0.01892564141666182,
+      "cmd_integration_rmse_m": 9.853579754795821e-16,
+      "peak_linear_vel_mps": 0.6496963460359217,
+      "peak_angular_vel_rps": 0.4449974972848779,
+      "cruise_linear_jerk_rms": 0.16482396799433693,
+      "cruise_peak_linear_jerk": 0.2172921306010009,
+      "full_frame_linear_jerk_rms": 75.03881132021064,
+      "full_frame_peak_linear_jerk": 803.0287866427021,
+      "linear_jerk_rms": 0.16482396799433693,
+      "peak_linear_jerk": 0.2172921306010009,
+      "vertical_jerk_rms": 0.024161941744134968,
+      "raw_imu_rms_mean": 0.1679230764285045,
+      "gimbal_residual_rms_mean": 0.009242136716911035,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.16482396799433693,
+        "full_rms": 75.03881132021064,
+        "peak": 803.0287866427021,
+        "cruise_peak": 0.2172921306010009
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.07847194050747067,
+          "full_rms": 75.03802788522204,
+          "peak": 803.0294344671127,
+          "cruise_peak": 0.1731701922159934
+        },
+        "angular": {
+          "cruise_rms": 0.053747904457170835,
+          "full_rms": 51.39590951042606,
+          "peak": 550.0201605939128,
+          "cruise_peak": 0.11860972069580034
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.07847194050747067,
+        "full_rms": 75.03802788522204,
+        "peak": 803.0294344671127,
+        "cruise_peak": 0.1731701922159934
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.11025299318134785,
+      "scenario_id": "S02_kettle_orbit_crane",
+      "category": "手冲壶摇臂",
+      "prompt": "手冲壶0.55米缓升至1.0米环绕150°定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='pour_over_kettle', r=1.46m, arc=150deg, h=0.55->1.00m, dur=5.6s)",
+      "compile_ms": 4.299,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3763955342902711,
+      "naive_cruise_linear_jerk_rms": 0.15747614435010768,
+      "naive_full_frame_linear_jerk_rms": 0.1479496592521031,
+      "naive_linear_jerk_rms": 0.15747614435010768,
+      "naive_peak_linear_jerk": 0.2135459678271474
+    },
+    {
+      "duration_s": 6.86,
+      "sample_count": 344,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.39,
+      "max_frame_step_m": 0.008789275648174444,
+      "tracking_rmse_m": 0.011315881660662094,
+      "cmd_integration_rmse_m": 6.314858476884787e-16,
+      "peak_linear_vel_mps": 0.4394637824087222,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.1537344787338502,
+      "cruise_peak_linear_jerk": 0.3359739290664798,
+      "full_frame_linear_jerk_rms": 59.46895735612215,
+      "full_frame_peak_linear_jerk": 550.0579316457391,
+      "linear_jerk_rms": 0.1537344787338502,
+      "peak_linear_jerk": 0.3359739290664798,
+      "vertical_jerk_rms": 4.378280923676364,
+      "raw_imu_rms_mean": 0.14323179134277467,
+      "gimbal_residual_rms_mean": 0.01076677155380235,
+      "gimbal_isolation_db": 22.479078501745235,
+      "imu_warning_count": 0,
+      "action_switch_count": 3,
+      "min_action_switch_gap_ms": 540.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.1537344787338502,
+        "full_rms": 59.46895735612215,
+        "peak": 550.0579316457391,
+        "cruise_peak": 0.3359739290664798
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.1537344787338502,
+          "full_rms": 59.46895735612215,
+          "peak": 550.0579316457391,
+          "cruise_peak": 0.3359739290664798
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.1537344787338502,
+        "full_rms": 59.46895735612215,
+        "peak": 550.0579316457391,
+        "cruise_peak": 0.3359739290664798
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.14167698100209236,
+      "scenario_id": "S03_under_desk_quad_reveal",
+      "category": "四足极低机位",
+      "prompt": "四足46厘米桌底极低机位仰拍穿过展示咖啡吧台",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "low_angle_reveal(target='table_underside', quad_h=0.46m, lift_h=0.46m, dur=5.2s)",
+      "compile_ms": 4.049,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.27906976744186046,
+      "naive_cruise_linear_jerk_rms": 0.2837756073350849,
+      "naive_full_frame_linear_jerk_rms": 0.24990469532782125,
+      "naive_linear_jerk_rms": 0.2837756073350849,
+      "naive_peak_linear_jerk": 0.6221833018330537
+    },
+    {
+      "duration_s": 7.88,
+      "sample_count": 395,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.48,
+      "max_frame_step_m": 0.012985002745619534,
+      "tracking_rmse_m": 0.014918391192621836,
+      "cmd_integration_rmse_m": 6.471487552571068e-16,
+      "peak_linear_vel_mps": 0.6492501372809767,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 4.16657727029362,
+      "cruise_peak_linear_jerk": 31.871891512627453,
+      "full_frame_linear_jerk_rms": 77.59434607263381,
+      "full_frame_peak_linear_jerk": 559.4625305027625,
+      "linear_jerk_rms": 4.16657727029362,
+      "peak_linear_jerk": 31.871891512627453,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.11188968946212488,
+      "gimbal_residual_rms_mean": 0.006158175691010282,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 21.56074259436323,
+          "full_rms": 54.2607853165682,
+          "peak": 559.4625305027625,
+          "cruise_peak": 31.871891512627453
+        },
+        "lateral": {
+          "cruise_rms": 0.2734144078648061,
+          "full_rms": 55.46755555519785,
+          "peak": 550.1029775297206,
+          "cruise_peak": 0.598181761068961
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.12620497727766633,
+      "scenario_id": "S04_follow_cut_bench",
+      "category": "料理台切镜",
+      "prompt": "沿料理台跟拍切镜：从手冲壶平滑转场到桌搭特写定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "follow_cut(target='pour_over_kettle', h=0.86m, arc=95deg, dur=6.4s)",
+      "compile_ms": 4.184,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3738738738738739,
+      "naive_cruise_linear_jerk_rms": 0.3792323917719756,
+      "naive_full_frame_linear_jerk_rms": 0.35238665362417365,
+      "naive_linear_jerk_rms": 0.3792323917719756,
+      "naive_peak_linear_jerk": 1.4815013855695724
+    },
+    {
+      "duration_s": 6.48,
+      "sample_count": 325,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.00648105473481686,
+      "tracking_rmse_m": 0.006154774019029636,
+      "cmd_integration_rmse_m": 5.678089062704663e-16,
+      "peak_linear_vel_mps": 0.32405273674084023,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.37237053636550155,
+      "cruise_peak_linear_jerk": 0.7887186604441099,
+      "full_frame_linear_jerk_rms": 61.17529421077742,
+      "full_frame_peak_linear_jerk": 550.142294944933,
+      "linear_jerk_rms": 0.37237053636550155,
+      "peak_linear_jerk": 0.7887186604441099,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.055846886619426606,
+      "gimbal_residual_rms_mean": 0.003073696434869246,
+      "gimbal_isolation_db": 25.18675986939059,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 61.17529421077742,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.37237053636550155,
+          "full_rms": 61.17529421077742,
+          "peak": 550.142294944933,
+          "cruise_peak": 0.7887186604441099
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 61.17529421077742,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.0539140310138464,
+      "scenario_id": "S05_unbox_low_dolly",
+      "category": "数码开箱推轨",
+      "prompt": "52厘米低机位推进到桌搭开箱区域，5秒定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "dolly_in(target='craft_bench', dist=1.68->1.14m, h=0.52->0.52m, dur=5.0s)",
+      "compile_ms": 3.322,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.7076923076923077,
+      "naive_cruise_linear_jerk_rms": 0.1140844826632083,
+      "naive_full_frame_linear_jerk_rms": 0.10141274913598973,
+      "naive_linear_jerk_rms": 0.1140844826632083,
+      "naive_peak_linear_jerk": 0.2499310080000003
+    },
+    {
+      "duration_s": 7.08,
+      "sample_count": 355,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.3267676569082072,
+      "max_frame_step_m": 0.01222144940965668,
+      "tracking_rmse_m": 0.016258290187814387,
+      "cmd_integration_rmse_m": 1.0177784578715488e-15,
+      "peak_linear_vel_mps": 0.6110742546051151,
+      "peak_angular_vel_rps": 0.4185440100035035,
+      "cruise_linear_jerk_rms": 0.2503199294333124,
+      "cruise_peak_linear_jerk": 0.36896601168487253,
+      "full_frame_linear_jerk_rms": 85.46586158729389,
+      "full_frame_peak_linear_jerk": 803.0654841802923,
+      "linear_jerk_rms": 0.2503199294333124,
+      "peak_linear_jerk": 0.36896601168487253,
+      "vertical_jerk_rms": 0.0787388350532866,
+      "raw_imu_rms_mean": 0.14580812725815653,
+      "gimbal_residual_rms_mean": 0.008024975930752406,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.2503199294333124,
+        "full_rms": 85.46586158729389,
+        "peak": 803.0654841802923,
+        "cruise_peak": 0.36896601168487253
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.17563237751027266,
+          "full_rms": 85.46497584901016,
+          "peak": 803.0661320935218,
+          "cruise_peak": 0.3844660276808298
+        },
+        "angular": {
+          "cruise_rms": 0.12029614897963882,
+          "full_rms": 58.53765469110285,
+          "peak": 550.045295954467,
+          "cruise_peak": 0.26333289567186113
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.17563237751027266,
+        "full_rms": 85.46497584901016,
+        "peak": 803.0661320935218,
+        "cruise_peak": 0.3844660276808298
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.034431053791195154,
+      "scenario_id": "S06_keyboard_crane_up",
+      "category": "桌搭缓升环绕",
+      "prompt": "桌搭0.60米缓升到1.0米环绕90°定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='craft_bench', r=1.46m, arc=90deg, h=0.60->1.00m, dur=5.6s)",
+      "compile_ms": 4.15,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3448275862068966,
+      "naive_cruise_linear_jerk_rms": 0.29979789470891643,
+      "naive_full_frame_linear_jerk_rms": 0.2719913892452839,
+      "naive_linear_jerk_rms": 0.29979789470891643,
+      "naive_peak_linear_jerk": 0.46146525750852163
+    },
+    {
+      "duration_s": 5.48,
+      "sample_count": 275,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.00648105473481686,
+      "tracking_rmse_m": 0.006690944775856592,
+      "cmd_integration_rmse_m": 5.478582459644815e-16,
+      "peak_linear_vel_mps": 0.32405273674084023,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.37237053636550155,
+      "cruise_peak_linear_jerk": 0.7887186604441099,
+      "full_frame_linear_jerk_rms": 66.54202365030382,
+      "full_frame_peak_linear_jerk": 550.142294944933,
+      "linear_jerk_rms": 0.37237053636550155,
+      "peak_linear_jerk": 0.7887186604441099,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.059768775434304984,
+      "gimbal_residual_rms_mean": 0.003289549034681891,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 66.54202365030382,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.37237053636550155,
+          "full_rms": 66.54202365030382,
+          "peak": 550.142294944933,
+          "cruise_peak": 0.7887186604441099
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 66.54202365030382,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.03989203833043575,
+      "scenario_id": "S07_espresso_pull_back",
+      "category": "意式浓缩拉远",
+      "prompt": "从咖啡杯拉远，4秒平稳定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "dolly_out(target='coffee_cup', dist=1.14->1.68m, h=0.78->0.78m, dur=4.0s)",
+      "compile_ms": 2.563,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.48727272727272725,
+      "naive_cruise_linear_jerk_rms": 0.22193921800156463,
+      "naive_full_frame_linear_jerk_rms": 0.1924317679161345,
+      "naive_linear_jerk_rms": 0.22193921800156463,
+      "naive_peak_linear_jerk": 0.4836585937499993
+    },
+    {
+      "duration_s": 10.28,
+      "sample_count": 515,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.3267860421387865,
+      "max_frame_step_m": 0.012993831504391913,
+      "tracking_rmse_m": 0.019598100119987322,
+      "cmd_integration_rmse_m": 5.497604188828817e-16,
+      "peak_linear_vel_mps": 0.6496937194359953,
+      "peak_angular_vel_rps": 0.4449956982438324,
+      "cruise_linear_jerk_rms": 0.13930105864022363,
+      "cruise_peak_linear_jerk": 0.19020780391789727,
+      "full_frame_linear_jerk_rms": 70.90379580795349,
+      "full_frame_peak_linear_jerk": 803.0198060990841,
+      "linear_jerk_rms": 0.13930105864022363,
+      "peak_linear_jerk": 0.19020780391789727,
+      "vertical_jerk_rms": 0.009010754183741646,
+      "raw_imu_rms_mean": 0.17372147752783093,
+      "gimbal_residual_rms_mean": 0.009561268648264606,
+      "gimbal_isolation_db": 25.18675986939059,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.13930105864022363,
+        "full_rms": 70.90379580795349,
+        "peak": 803.0198060990841,
+        "cruise_peak": 0.19020780391789727
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.05458843953575232,
+          "full_rms": 70.90306245371427,
+          "peak": 803.0204539017604,
+          "cruise_peak": 0.1207329700661508
+        },
+        "angular": {
+          "cruise_rms": 0.0373893421477758,
+          "full_rms": 48.563741406653605,
+          "peak": 550.0140095217538,
+          "cruise_peak": 0.08269381511383234
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.05458843953575232,
+        "full_rms": 70.90306245371427,
+        "peak": 803.0204539017604,
+        "cruise_peak": 0.1207329700661508
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.13334996765479445,
+      "scenario_id": "S08_wide_180_studio_orbit",
+      "category": "大角度弧轨环绕",
+      "prompt": "手冲壶0.70米缓升至0.98米环绕180°展示片场",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='pour_over_kettle', r=1.46m, arc=180deg, h=0.70->0.98m, dur=5.6s)",
+      "compile_ms": 5.615,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3944055944055944,
+      "naive_cruise_linear_jerk_rms": 0.13160730844523377,
+      "naive_full_frame_linear_jerk_rms": 0.12673256627185103,
+      "naive_linear_jerk_rms": 0.13160730844523377,
+      "naive_peak_linear_jerk": 0.18784982779608975
+    },
+    {
+      "duration_s": 12.7,
+      "sample_count": 636,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.010248602899194048,
+      "tracking_rmse_m": 0.010945309282424395,
+      "cmd_integration_rmse_m": 7.571994114118053e-16,
+      "peak_linear_vel_mps": 0.5124301449597024,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.3876787549184196,
+      "cruise_peak_linear_jerk": 1.309068174227962,
+      "full_frame_linear_jerk_rms": 61.751023883329104,
+      "full_frame_peak_linear_jerk": 550.2315981955095,
+      "linear_jerk_rms": 0.3876787549184196,
+      "peak_linear_jerk": 1.309068174227962,
+      "vertical_jerk_rms": 3.9320251461517617,
+      "raw_imu_rms_mean": 0.13791630893142579,
+      "gimbal_residual_rms_mean": 0.010351622326137618,
+      "gimbal_isolation_db": 22.492144139501285,
+      "imu_warning_count": 0,
+      "action_switch_count": 5,
+      "min_action_switch_gap_ms": 540.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.3876787549184196,
+        "full_rms": 61.751023883329104,
+        "peak": 550.2315981955095,
+        "cruise_peak": 1.309068174227962
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.3876787549184196,
+          "full_rms": 61.751023883329104,
+          "peak": 550.2315981955095,
+          "cruise_peak": 1.309068174227962
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.3876787549184196,
+        "full_rms": 61.751023883329104,
+        "peak": 550.2315981955095,
+        "cruise_peak": 1.309068174227962
+      },
+      "reversal_hold_frames": 4,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.16012100968509912,
+      "scenario_id": "S09_quad_crawl_and_lift",
+      "category": "四足仰拍拉升",
+      "prompt": "四足46厘米极低机位仰拍桌底并拉升至0.95米定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "low_angle_reveal(target='table_underside', quad_h=0.46m, lift_h=0.95m, dur=5.2s)",
+      "compile_ms": 5.592,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.23270440251572327,
+      "naive_cruise_linear_jerk_rms": 0.6102787959679402,
+      "naive_full_frame_linear_jerk_rms": 0.4994794725015362,
+      "naive_linear_jerk_rms": 0.6102787959679402,
+      "naive_peak_linear_jerk": 2.027659259370984
+    },
+    {
+      "duration_s": 7.64,
+      "sample_count": 383,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32677221103392207,
+      "max_frame_step_m": 0.012993728904937921,
+      "tracking_rmse_m": 0.01854498653957865,
+      "cmd_integration_rmse_m": 1.0875543331818909e-15,
+      "peak_linear_vel_mps": 0.6496885894125004,
+      "peak_angular_vel_rps": 0.4449921845291099,
+      "cruise_linear_jerk_rms": 0.21076258392199151,
+      "cruise_peak_linear_jerk": 0.2671472521805664,
+      "full_frame_linear_jerk_rms": 82.26949754116764,
+      "full_frame_peak_linear_jerk": 803.0452986238498,
+      "linear_jerk_rms": 0.21076258392199151,
+      "peak_linear_jerk": 0.2671472521805664,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.16467622124555437,
+      "gimbal_residual_rms_mean": 0.009063436563608326,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.21076258392199151,
+        "full_rms": 82.26949754116764,
+        "peak": 803.0452986238498,
+        "cruise_peak": 0.2671472521805664
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.1222960423828107,
+          "full_rms": 82.26862280708364,
+          "peak": 803.0459464882233,
+          "cruise_peak": 0.26897520988278245
+        },
+        "angular": {
+          "cruise_rms": 0.08376441259096636,
+          "full_rms": 56.348371785673734,
+          "peak": 550.0314701974133,
+          "cruise_peak": 0.18422959581015919
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.1222960423828107,
+        "full_rms": 82.26862280708364,
+        "peak": 803.0459464882233,
+        "cruise_peak": 0.26897520988278245
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.03511703107506037,
+      "scenario_id": "S10_counter_clockwise_orbit",
+      "category": "反向弧形环绕",
+      "prompt": "咖啡杯0.85米环绕-120°定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='coffee_cup', r=1.46m, arc=-120deg, h=0.85->0.85m, dur=5.6s)",
+      "compile_ms": 4.53,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.36363636363636365,
+      "naive_cruise_linear_jerk_rms": 0.20303399682235831,
+      "naive_full_frame_linear_jerk_rms": 0.1881858975809412,
+      "naive_linear_jerk_rms": 0.20303399682235831,
+      "naive_peak_linear_jerk": 0.26077138385909726
+    },
+    {
+      "duration_s": 6.64,
+      "sample_count": 333,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32676742518014645,
+      "max_frame_step_m": 0.012969703841875494,
+      "tracking_rmse_m": 0.01813538077221399,
+      "cmd_integration_rmse_m": 1.8667239519577064e-15,
+      "peak_linear_vel_mps": 0.6484873243877698,
+      "peak_angular_vel_rps": 0.44416940026559576,
+      "cruise_linear_jerk_rms": 0.26421959736143596,
+      "cruise_peak_linear_jerk": 0.3671288224022244,
+      "full_frame_linear_jerk_rms": 88.26056249977687,
+      "full_frame_peak_linear_jerk": 803.065037330762,
+      "linear_jerk_rms": 0.26421959736143596,
+      "peak_linear_jerk": 0.3671288224022244,
+      "vertical_jerk_rms": 0.034633765248755756,
+      "raw_imu_rms_mean": 0.16120729664275288,
+      "gimbal_residual_rms_mean": 0.008872514171512932,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.26421959736143596,
+        "full_rms": 88.26056249977687,
+        "peak": 803.065037330762,
+        "cruise_peak": 0.3671288224022244
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.1745567992172246,
+          "full_rms": 88.25960623913983,
+          "peak": 803.0656852429097,
+          "cruise_peak": 0.38262916057796303
+        },
+        "angular": {
+          "cruise_rms": 0.11955945151864628,
+          "full_rms": 60.451785095301254,
+          "peak": 550.0449898924039,
+          "cruise_peak": 0.262074767519091
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.1745567992172246,
+        "full_rms": 88.25960623913983,
+        "peak": 803.0656852429097,
+        "cruise_peak": 0.38262916057796303
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.09909900836646557,
+      "scenario_id": "S11_natural_light_no_neck",
+      "category": "自然光无补光",
+      "prompt": "咖啡杯0.75米缓升至0.95米环绕100°关灯自然光拍摄",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='coffee_cup', r=1.46m, arc=100deg, h=0.75->0.95m, dur=5.6s)",
+      "compile_ms": 3.506,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.37054631828978624,
+      "naive_cruise_linear_jerk_rms": 0.2581325086218741,
+      "naive_full_frame_linear_jerk_rms": 0.2422818823832415,
+      "naive_linear_jerk_rms": 0.2581325086218741,
+      "naive_peak_linear_jerk": 0.3741484649556007
+    },
+    {
+      "duration_s": 7.28,
+      "sample_count": 365,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.012993174892803105,
+      "tracking_rmse_m": 0.013896526480226495,
+      "cmd_integration_rmse_m": 7.233984365727815e-16,
+      "peak_linear_vel_mps": 0.6496608885315225,
+      "peak_angular_vel_rps": 0.44497321132296064,
+      "cruise_linear_jerk_rms": 1.0688681886403388,
+      "cruise_peak_linear_jerk": 4.044433593749855,
+      "full_frame_linear_jerk_rms": 102.05190750560011,
+      "full_frame_peak_linear_jerk": 803.1822418250272,
+      "linear_jerk_rms": 1.0688681886403388,
+      "peak_linear_jerk": 4.044433593749855,
+      "vertical_jerk_rms": 0.27266332312600244,
+      "raw_imu_rms_mean": 0.12421104403549316,
+      "gimbal_residual_rms_mean": 0.006836317408793132,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 1.0688681886403388,
+        "full_rms": 102.05190750560011,
+        "peak": 803.1822418250272,
+        "cruise_peak": 4.044433593749855
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 2.0922783920905554,
+          "full_rms": 57.57894020278631,
+          "peak": 550.8274707031251,
+          "cruise_peak": 4.044433593749855
+        },
+        "lateral": {
+          "cruise_rms": 0.48292973636886166,
+          "full_rms": 84.25609050540768,
+          "peak": 803.1828900208982,
+          "cruise_peak": 1.0440467819351762
+        },
+        "angular": {
+          "cruise_rms": 0.33077379203346624,
+          "full_rms": 57.70965103110116,
+          "peak": 550.1252671376014,
+          "cruise_peak": 0.715100535571972
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 1.0305836590094213,
+        "full_rms": 102.05108104342399,
+        "peak": 803.1828900208982,
+        "cruise_peak": 4.044433593749855
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.27046899776905775,
+      "scenario_id": "S12_fast_accent_dolly_orbit",
+      "category": "快节奏短视频转场",
+      "prompt": "低机位推进到咖啡杯并环绕60°定格，4秒完成",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "dolly_in(target='coffee_cup', dist=1.68->1.14m, h=0.54->0.54m, dur=2.4s) |> orbit_crane(target='coffee_cup', r=1.46m, arc=60deg, h=0.54->1.00m, dur=3.2s)",
+      "compile_ms": 4.436,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.5023474178403756,
+      "naive_cruise_linear_jerk_rms": 0.5144922920143723,
+      "naive_full_frame_linear_jerk_rms": 0.46584964757826675,
+      "naive_linear_jerk_rms": 0.5144922920143723,
+      "naive_peak_linear_jerk": 1.0194091424232203
+    },
+    {
+      "duration_s": 8.42,
+      "sample_count": 422,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.3267673014343724,
+      "max_frame_step_m": 0.012967054919353314,
+      "tracking_rmse_m": 0.018726518810970982,
+      "cmd_integration_rmse_m": 6.932846970440532e-16,
+      "peak_linear_vel_mps": 0.6483548769554259,
+      "peak_angular_vel_rps": 0.4440786828461821,
+      "cruise_linear_jerk_rms": 0.1828778467908177,
+      "cruise_peak_linear_jerk": 0.2365275847971146,
+      "full_frame_linear_jerk_rms": 78.35866844868438,
+      "full_frame_peak_linear_jerk": 803.0354230066689,
+      "linear_jerk_rms": 0.1828778467908177,
+      "peak_linear_jerk": 0.2365275847971146,
+      "vertical_jerk_rms": 0.02180238096911138,
+      "raw_imu_rms_mean": 0.1662530572874348,
+      "gimbal_residual_rms_mean": 0.009150222338316406,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.1828778467908177,
+        "full_rms": 78.35866844868438,
+        "peak": 803.0354230066689,
+        "cruise_peak": 0.2365275847971146
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.09609671659443293,
+          "full_rms": 78.3578455757932,
+          "peak": 803.0360708471406,
+          "cruise_peak": 0.21175301717635264
+        },
+        "angular": {
+          "cruise_rms": 0.06581966890029703,
+          "full_rms": 53.66975724369398,
+          "peak": 550.0247060596854,
+          "cruise_peak": 0.14503631313458887
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.09609671659443293,
+        "full_rms": 78.3578455757932,
+        "peak": 803.0360708471406,
+        "cruise_peak": 0.21175301717635264
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.066140026319772,
+      "scenario_id": "S13_craft_ceramic_orbit",
+      "category": "手作器物展示",
+      "prompt": "桌搭手作台0.62米缓升至0.92米环绕135°定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='craft_bench', r=1.46m, arc=135deg, h=0.62->0.92m, dur=5.6s)",
+      "compile_ms": 4.717,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3706293706293706,
+      "naive_cruise_linear_jerk_rms": 0.1767232903547195,
+      "naive_full_frame_linear_jerk_rms": 0.16502116770493266,
+      "naive_linear_jerk_rms": 0.1767232903547195,
+      "naive_peak_linear_jerk": 0.23325168398887683
+    },
+    {
+      "duration_s": 10.2,
+      "sample_count": 511,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.012950008207113534,
+      "tracking_rmse_m": 0.015654869654371746,
+      "cmd_integration_rmse_m": 5.757510584870448e-16,
+      "peak_linear_vel_mps": 0.6475025329501394,
+      "peak_angular_vel_rps": 0.4434948855822873,
+      "cruise_linear_jerk_rms": 0.7542634981927699,
+      "cruise_peak_linear_jerk": 4.044433593749855,
+      "full_frame_linear_jerk_rms": 86.19980207525718,
+      "full_frame_peak_linear_jerk": 803.0533883608573,
+      "linear_jerk_rms": 0.7542634981927699,
+      "peak_linear_jerk": 4.044433593749855,
+      "vertical_jerk_rms": 0.05050882076798517,
+      "raw_imu_rms_mean": 0.13940490743200562,
+      "gimbal_residual_rms_mean": 0.007672556035164569,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.7542634981927699,
+        "full_rms": 86.19980207525718,
+        "peak": 803.0533883608573,
+        "cruise_peak": 4.044433593749855
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 2.0922783920905554,
+          "full_rms": 48.62482914591633,
+          "peak": 550.8274707031251,
+          "cruise_peak": 4.044433593749855
+        },
+        "lateral": {
+          "cruise_rms": 0.14372667731230043,
+          "full_rms": 71.17530122564754,
+          "peak": 803.0540362448102,
+          "cruise_peak": 0.3156380173434392
+        },
+        "angular": {
+          "cruise_rms": 0.09844292966595954,
+          "full_rms": 48.75020631893668,
+          "peak": 550.0370111265823,
+          "cruise_peak": 0.2161904228380196
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.7346221057291256,
+        "full_rms": 86.19917351130009,
+        "peak": 803.0540362448102,
+        "cruise_peak": 4.044433593749855
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 4.196208028588444,
+      "scenario_id": "S14_english_creator_prompt",
+      "category": "英文口令兼容",
+      "prompt": "Low angle dolly push to coffee cup then crane orbit 110 deg hold",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "dolly_in(target='coffee_cup', dist=1.68->1.14m, h=0.54->0.54m, dur=2.9s) |> orbit_crane(target='coffee_cup', r=1.46m, arc=110deg, h=0.54->1.00m, dur=3.9s)",
+      "compile_ms": 5.497,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.4976303317535545,
+      "naive_cruise_linear_jerk_rms": 0.231908530769601,
+      "naive_full_frame_linear_jerk_rms": 0.21744447015363239,
+      "naive_linear_jerk_rms": 0.231908530769601,
+      "naive_peak_linear_jerk": 0.5291568533696833
+    },
+    {
+      "duration_s": 7.88,
+      "sample_count": 395,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.48,
+      "max_frame_step_m": 0.012985002745619534,
+      "tracking_rmse_m": 0.014918391192621836,
+      "cmd_integration_rmse_m": 6.471487552571068e-16,
+      "peak_linear_vel_mps": 0.6492501372809767,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 4.16657727029362,
+      "cruise_peak_linear_jerk": 31.871891512627453,
+      "full_frame_linear_jerk_rms": 77.59434607263381,
+      "full_frame_peak_linear_jerk": 559.4625305027625,
+      "linear_jerk_rms": 4.16657727029362,
+      "peak_linear_jerk": 31.871891512627453,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.11188968946212488,
+      "gimbal_residual_rms_mean": 0.006158175691010282,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 21.56074259436323,
+          "full_rms": 54.2607853165682,
+          "peak": 559.4625305027625,
+          "cruise_peak": 31.871891512627453
+        },
+        "lateral": {
+          "cruise_rms": 0.2734144078648061,
+          "full_rms": 55.46755555519785,
+          "peak": 550.1029775297206,
+          "cruise_peak": 0.598181761068961
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.12263702228665352,
+      "scenario_id": "S15_multi_cut_high_eye",
+      "category": "高机位料理切镜",
+      "prompt": "0.92米高机位沿料理台跟拍切镜到桌搭定格",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": true,
+      "dsl_source": "follow_cut(target='craft_bench', h=0.92m, arc=95deg, dur=6.4s)",
+      "compile_ms": 3.62,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3738738738738739,
+      "naive_cruise_linear_jerk_rms": 0.3792323917719756,
+      "naive_full_frame_linear_jerk_rms": 0.35238665362417365,
+      "naive_linear_jerk_rms": 0.3792323917719756,
+      "naive_peak_linear_jerk": 1.4815013855695724
+    },
+    {
+      "duration_s": 6.86,
+      "sample_count": 344,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.32000000000000006,
+      "max_frame_step_m": 0.00648105473481686,
+      "tracking_rmse_m": 0.005982387922600941,
+      "cmd_integration_rmse_m": 6.944670457780669e-16,
+      "peak_linear_vel_mps": 0.32405273674084023,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.37237053636550155,
+      "cruise_peak_linear_jerk": 0.7887186604441099,
+      "full_frame_linear_jerk_rms": 59.45169961600857,
+      "full_frame_peak_linear_jerk": 550.142294944933,
+      "linear_jerk_rms": 0.37237053636550155,
+      "peak_linear_jerk": 0.7887186604441099,
+      "vertical_jerk_rms": 4.378280923676364,
+      "raw_imu_rms_mean": 0.08130822749656925,
+      "gimbal_residual_rms_mean": 0.08130822749656925,
+      "gimbal_isolation_db": 0.0,
+      "imu_warning_count": 0,
+      "action_switch_count": 3,
+      "min_action_switch_gap_ms": 540.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_BLOCKED",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.42,
+        "deficit_m": 0.16
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 59.45169961600857,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.37237053636550155,
+          "full_rms": 59.45169961600857,
+          "peak": 550.142294944933,
+          "cruise_peak": 0.7887186604441099
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 59.45169961600857,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_42",
+      "measured_dry_run_max_gap_ms": 0.0747410231269896,
+      "scenario_id": "S16_gimbal_off_comparison",
+      "category": "无云台防抖对照",
+      "prompt": "四足46厘米桌底极低机位仰拍咖啡吧台",
+      "robot_model": "t1_pro",
+      "gimbal_enabled": false,
+      "dsl_source": "low_angle_reveal(target='table_underside', quad_h=0.46m, lift_h=0.46m, dur=5.2s)",
+      "compile_ms": 3.11,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.7558139534883721,
+      "naive_cruise_linear_jerk_rms": 0.10148266752374578,
+      "naive_full_frame_linear_jerk_rms": 0.08936989104441324,
+      "naive_linear_jerk_rms": 0.10148266752374578,
+      "naive_peak_linear_jerk": 0.22250263774162193
+    },
+    {
+      "duration_s": 7.64,
+      "sample_count": 383,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.33677221103392196,
+      "max_frame_step_m": 0.012993728904937935,
+      "tracking_rmse_m": 0.018544986539578655,
+      "cmd_integration_rmse_m": 1.288912829934833e-15,
+      "peak_linear_vel_mps": 0.6496885894125004,
+      "peak_angular_vel_rps": 0.4449921845291099,
+      "cruise_linear_jerk_rms": 0.21076258392199107,
+      "cruise_peak_linear_jerk": 0.2671472521808686,
+      "full_frame_linear_jerk_rms": 82.26949754116764,
+      "full_frame_peak_linear_jerk": 803.0452986238498,
+      "linear_jerk_rms": 0.21076258392199107,
+      "peak_linear_jerk": 0.2671472521808686,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.16467622124555437,
+      "gimbal_residual_rms_mean": 0.009063436563608326,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.21076258392199107,
+        "full_rms": 82.26949754116764,
+        "peak": 803.0452986238498,
+        "cruise_peak": 0.2671472521808686
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.1222960423828107,
+          "full_rms": 82.26862280708364,
+          "peak": 803.0459464882233,
+          "cruise_peak": 0.26897520988278245
+        },
+        "angular": {
+          "cruise_rms": 0.08376441259096636,
+          "full_rms": 56.348371785673734,
+          "peak": 550.0314701974133,
+          "cruise_peak": 0.18422959581015919
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.1222960423828107,
+        "full_rms": 82.26862280708364,
+        "peak": 803.0459464882233,
+        "cruise_peak": 0.26897520988278245
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.05784496897831559,
+      "scenario_id": "S17_q1_level_orbit",
+      "category": "Q1定高环绕",
+      "prompt": "咖啡杯0.88米环绕120°定格",
+      "robot_model": "q1",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='coffee_cup', r=1.46m, arc=120deg, h=0.88->0.88m, dur=5.6s)",
+      "compile_ms": 4.302,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.36363636363636365,
+      "naive_cruise_linear_jerk_rms": 0.2030339968223582,
+      "naive_full_frame_linear_jerk_rms": 0.18818589758094112,
+      "naive_linear_jerk_rms": 0.2030339968223582,
+      "naive_peak_linear_jerk": 0.26077138385905185
+    },
+    {
+      "duration_s": 7.64,
+      "sample_count": 383,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.33677221103392196,
+      "max_frame_step_m": 0.012993728904937935,
+      "tracking_rmse_m": 0.018544986539578655,
+      "cmd_integration_rmse_m": 1.288912829934833e-15,
+      "peak_linear_vel_mps": 0.6496885894125004,
+      "peak_angular_vel_rps": 0.4449921845291099,
+      "cruise_linear_jerk_rms": 0.21076258392199107,
+      "cruise_peak_linear_jerk": 0.2671472521808686,
+      "full_frame_linear_jerk_rms": 82.26949754116764,
+      "full_frame_peak_linear_jerk": 803.0452986238498,
+      "linear_jerk_rms": 0.21076258392199107,
+      "peak_linear_jerk": 0.2671472521808686,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.16467622124555437,
+      "gimbal_residual_rms_mean": 0.009063436563608326,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": true,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.21076258392199107,
+        "full_rms": 82.26949754116764,
+        "peak": 803.0452986238498,
+        "cruise_peak": 0.2671472521808686
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "lateral": {
+          "cruise_rms": 0.1222960423828107,
+          "full_rms": 82.26862280708364,
+          "peak": 803.0459464882233,
+          "cruise_peak": 0.26897520988278245
+        },
+        "angular": {
+          "cruise_rms": 0.08376441259096636,
+          "full_rms": 56.348371785673734,
+          "peak": 550.0314701974133,
+          "cruise_peak": 0.18422959581015919
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.1222960423828107,
+        "full_rms": 82.26862280708364,
+        "peak": 803.0459464882233,
+        "cruise_peak": 0.26897520988278245
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [
+        "Q1 定高，取消四足、入桌及升降"
+      ],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.038183992728590965,
+      "scenario_id": "S18_q1_crane_degraded",
+      "category": "Q1升降诚实降级",
+      "prompt": "手冲壶0.55米缓升至1.0米环绕120°定格",
+      "robot_model": "q1",
+      "gimbal_enabled": true,
+      "dsl_source": "orbit_crane(target='pour_over_kettle', r=1.46m, arc=120deg, h=0.55->1.00m, dur=5.6s)",
+      "compile_ms": 3.494,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.36363636363636365,
+      "naive_cruise_linear_jerk_rms": 0.2030339968223582,
+      "naive_full_frame_linear_jerk_rms": 0.18818589758094112,
+      "naive_linear_jerk_rms": 0.2030339968223582,
+      "naive_peak_linear_jerk": 0.26077138385905185
+    },
+    {
+      "duration_s": 6.24,
+      "sample_count": 313,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.33000000000000007,
+      "max_frame_step_m": 0.00648105473481686,
+      "tracking_rmse_m": 0.006271647252478389,
+      "cmd_integration_rmse_m": 7.280457897316014e-16,
+      "peak_linear_vel_mps": 0.32405273674084023,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 0.37237053636550155,
+      "cruise_peak_linear_jerk": 0.7887186604441099,
+      "full_frame_linear_jerk_rms": 62.34435459047981,
+      "full_frame_peak_linear_jerk": 550.142294944933,
+      "linear_jerk_rms": 0.37237053636550155,
+      "peak_linear_jerk": 0.7887186604441099,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.05669644218463959,
+      "gimbal_residual_rms_mean": 0.0031204542054467407,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": true,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 62.34435459047981,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 0.37237053636550155,
+          "full_rms": 62.34435459047981,
+          "peak": 550.142294944933,
+          "cruise_peak": 0.7887186604441099
+        },
+        "lateral": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 0.37237053636550155,
+        "full_rms": 62.34435459047981,
+        "peak": 550.142294944933,
+        "cruise_peak": 0.7887186604441099
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [
+        "Q1 定高，取消四足、入桌及升降"
+      ],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.04119396908208728,
+      "scenario_id": "S19_q1_quad_degraded",
+      "category": "Q1四足诚实降级",
+      "prompt": "四足46厘米桌底极低机位仰拍展示咖啡吧台",
+      "robot_model": "q1",
+      "gimbal_enabled": true,
+      "dsl_source": "low_angle_reveal(target='table_underside', quad_h=0.46m, lift_h=0.46m, dur=5.2s)",
+      "compile_ms": 2.441,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.8306709265175719,
+      "naive_cruise_linear_jerk_rms": 0.10148266752374578,
+      "naive_full_frame_linear_jerk_rms": 0.09371823199290252,
+      "naive_linear_jerk_rms": 0.10148266752374578,
+      "naive_peak_linear_jerk": 0.22250263774162193
+    },
+    {
+      "duration_s": 7.88,
+      "sample_count": 395,
+      "control_hz": 50,
+      "max_watchdog_gap_ms": 20.0,
+      "deadzone_violation_count": 0,
+      "deadzone_violation_rate": 0.0,
+      "collision_violation_count": 0,
+      "clearance_margin_violations": 0,
+      "min_clearance_m": 0.49,
+      "max_frame_step_m": 0.012985002745619534,
+      "tracking_rmse_m": 0.014918391192621836,
+      "cmd_integration_rmse_m": 6.471487552571068e-16,
+      "peak_linear_vel_mps": 0.6492501372809767,
+      "peak_angular_vel_rps": 0.0,
+      "cruise_linear_jerk_rms": 4.16657727029362,
+      "cruise_peak_linear_jerk": 31.871891512627453,
+      "full_frame_linear_jerk_rms": 77.59434607263381,
+      "full_frame_peak_linear_jerk": 559.4625305027625,
+      "linear_jerk_rms": 4.16657727029362,
+      "peak_linear_jerk": 31.871891512627453,
+      "vertical_jerk_rms": 0.0,
+      "raw_imu_rms_mean": 0.11188968946212488,
+      "gimbal_residual_rms_mean": 0.006158175691010282,
+      "gimbal_isolation_db": 25.186759869390585,
+      "imu_warning_count": 0,
+      "action_switch_count": 1,
+      "min_action_switch_gap_ms": 0.0,
+      "degraded_mode": false,
+      "headroom_status": "HEADROOM_PASS",
+      "headroom_detail": {
+        "required_m": 0.58,
+        "actual_m": 0.62,
+        "deficit_m": 0.0
+      },
+      "world_vector_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "body_signed_jerk": {
+        "forward": {
+          "cruise_rms": 21.56074259436323,
+          "full_rms": 54.2607853165682,
+          "peak": 559.4625305027625,
+          "cruise_peak": 31.871891512627453
+        },
+        "lateral": {
+          "cruise_rms": 0.2734144078648061,
+          "full_rms": 55.46755555519785,
+          "peak": 550.1029775297206,
+          "cruise_peak": 0.598181761068961
+        },
+        "angular": {
+          "cruise_rms": 0.0,
+          "full_rms": 0.0,
+          "peak": 0.0,
+          "cruise_peak": 0.0
+        }
+      },
+      "scalar_speed_jerk": {
+        "cruise_rms": 4.16657727029362,
+        "full_rms": 77.59434607263381,
+        "peak": 559.4625305027625,
+        "cruise_peak": 31.871891512627453
+      },
+      "reversal_hold_frames": 0,
+      "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+      "degradation_notes": [],
+      "scene": "desk_62",
+      "measured_dry_run_max_gap_ms": 0.03454199759289622,
+      "scenario_id": "S20_q1_follow_cut",
+      "category": "Q1多机位跟拍",
+      "prompt": "0.88米沿料理台跟拍切镜到桌搭定格",
+      "robot_model": "q1",
+      "gimbal_enabled": true,
+      "dsl_source": "follow_cut(target='craft_bench', h=0.88m, arc=95deg, dur=6.4s)",
+      "compile_ms": 3.268,
+      "exec_completed": true,
+      "naive_deadzone_rate": 0.3738738738738739,
+      "naive_cruise_linear_jerk_rms": 0.3792323917719756,
+      "naive_full_frame_linear_jerk_rms": 0.35238665362417365,
+      "naive_linear_jerk_rms": 0.3792323917719756,
+      "naive_peak_linear_jerk": 1.4815013855695724
+    }
+  ],
+  "ablation": {
+    "control_hz": 50,
+    "groups": [
+      [
+        "naive_min_jerk"
+      ],
+      [
+        "scurve_ruckig_mild",
+        "scurve_ruckig_aggr"
+      ],
+      [
+        "raised_min_jerk_composite"
+      ],
+      [
+        "raised_min_jerk_per_axis"
+      ]
+    ],
+    "planners": {
+      "naive_min_jerk": {
+        "scenarios": [
+          {
+            "id": "S01_hero_dolly_orbit",
+            "frames": 670,
+            "axis_violations": 331,
+            "composite_violations": 331,
+            "diagonal_axis_violations": 381,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.21409491910564324,
+              "full_rms": 0.20166634243944148,
+              "peak": 0.5291568533696833,
+              "cruise_peak": 0.5291568533696833
+            },
+            "duration_s": 13.38
+          },
+          {
+            "id": "S02_kettle_orbit_crane",
+            "frames": 627,
+            "axis_violations": 236,
+            "composite_violations": 236,
+            "diagonal_axis_violations": 296,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.15747614435010768,
+              "full_rms": 0.1479496592521031,
+              "peak": 0.2135459678271474,
+              "cruise_peak": 0.2135459678271474
+            },
+            "duration_s": 12.52
+          },
+          {
+            "id": "S03_under_desk_quad_reveal",
+            "frames": 344,
+            "axis_violations": 96,
+            "composite_violations": 96,
+            "diagonal_axis_violations": 162,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.2837756073350849,
+              "full_rms": 0.24990469532782125,
+              "peak": 0.6221833018330537,
+              "cruise_peak": 0.6221833018330537
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S04_follow_cut_bench",
+            "frames": 444,
+            "axis_violations": 166,
+            "composite_violations": 166,
+            "diagonal_axis_violations": 228,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.3792323917719756,
+              "full_rms": 0.35238665362417365,
+              "peak": 1.4815013855695724,
+              "cruise_peak": 1.4815013855695724
+            },
+            "duration_s": 8.86
+          },
+          {
+            "id": "S05_unbox_low_dolly",
+            "frames": 325,
+            "axis_violations": 230,
+            "composite_violations": 230,
+            "diagonal_axis_violations": 250,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.1140844826632083,
+              "full_rms": 0.10141274913598973,
+              "peak": 0.2499310080000003,
+              "cruise_peak": 0.2499310080000003
+            },
+            "duration_s": 6.48
+          },
+          {
+            "id": "S06_keyboard_crane_up",
+            "frames": 406,
+            "axis_violations": 140,
+            "composite_violations": 140,
+            "diagonal_axis_violations": 178,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.29979789470891643,
+              "full_rms": 0.2719913892452839,
+              "peak": 0.46146525750852163,
+              "cruise_peak": 0.46146525750852163
+            },
+            "duration_s": 8.1
+          },
+          {
+            "id": "S07_espresso_pull_back",
+            "frames": 275,
+            "axis_violations": 134,
+            "composite_violations": 134,
+            "diagonal_axis_violations": 200,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.22193921800156463,
+              "full_rms": 0.1924317679161345,
+              "peak": 0.4836585937499993,
+              "cruise_peak": 0.4836585937499993
+            },
+            "duration_s": 5.48
+          },
+          {
+            "id": "S08_wide_180_studio_orbit",
+            "frames": 715,
+            "axis_violations": 282,
+            "composite_violations": 282,
+            "diagonal_axis_violations": 354,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.13160730844523377,
+              "full_rms": 0.12673256627185103,
+              "peak": 0.18784982779608975,
+              "cruise_peak": 0.18784982779608975
+            },
+            "duration_s": 14.28
+          },
+          {
+            "id": "S09_quad_crawl_and_lift",
+            "frames": 636,
+            "axis_violations": 148,
+            "composite_violations": 148,
+            "diagonal_axis_violations": 248,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.6102787959679402,
+              "full_rms": 0.4994794725015362,
+              "peak": 2.027659259370984,
+              "cruise_peak": 2.027659259370984
+            },
+            "duration_s": 12.7
+          },
+          {
+            "id": "S10_counter_clockwise_orbit",
+            "frames": 517,
+            "axis_violations": 188,
+            "composite_violations": 188,
+            "diagonal_axis_violations": 238,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.20303399682235831,
+              "full_rms": 0.1881858975809412,
+              "peak": 0.26077138385909726,
+              "cruise_peak": 0.26077138385909726
+            },
+            "duration_s": 10.32
+          },
+          {
+            "id": "S11_natural_light_no_neck",
+            "frames": 421,
+            "axis_violations": 156,
+            "composite_violations": 156,
+            "diagonal_axis_violations": 198,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.2581325086218741,
+              "full_rms": 0.2422818823832415,
+              "peak": 0.3741484649556007,
+              "cruise_peak": 0.3741484649556007
+            },
+            "duration_s": 8.4
+          },
+          {
+            "id": "S12_fast_accent_dolly_orbit",
+            "frames": 426,
+            "axis_violations": 214,
+            "composite_violations": 214,
+            "diagonal_axis_violations": 238,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.5144922920143723,
+              "full_rms": 0.46584964757826675,
+              "peak": 1.0194091424232203,
+              "cruise_peak": 1.0194091424232203
+            },
+            "duration_s": 8.5
+          },
+          {
+            "id": "S13_craft_ceramic_orbit",
+            "frames": 572,
+            "axis_violations": 212,
+            "composite_violations": 212,
+            "diagonal_axis_violations": 266,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.1767232903547195,
+              "full_rms": 0.16502116770493266,
+              "peak": 0.23325168398887683,
+              "cruise_peak": 0.23325168398887683
+            },
+            "duration_s": 11.42
+          },
+          {
+            "id": "S14_english_creator_prompt",
+            "frames": 633,
+            "axis_violations": 315,
+            "composite_violations": 315,
+            "diagonal_axis_violations": 361,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.231908530769601,
+              "full_rms": 0.21744447015363239,
+              "peak": 0.5291568533696833,
+              "cruise_peak": 0.5291568533696833
+            },
+            "duration_s": 12.64
+          },
+          {
+            "id": "S15_multi_cut_high_eye",
+            "frames": 444,
+            "axis_violations": 166,
+            "composite_violations": 166,
+            "diagonal_axis_violations": 228,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.3792323917719756,
+              "full_rms": 0.35238665362417365,
+              "peak": 1.4815013855695724,
+              "cruise_peak": 1.4815013855695724
+            },
+            "duration_s": 8.86
+          },
+          {
+            "id": "S16_gimbal_off_comparison",
+            "frames": 344,
+            "axis_violations": 260,
+            "composite_violations": 260,
+            "diagonal_axis_violations": 260,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.10148266752374578,
+              "full_rms": 0.08936989104441324,
+              "peak": 0.22250263774162193,
+              "cruise_peak": 0.22250263774162193
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S17_q1_level_orbit",
+            "frames": 517,
+            "axis_violations": 188,
+            "composite_violations": 188,
+            "diagonal_axis_violations": 238,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.2030339968223582,
+              "full_rms": 0.18818589758094112,
+              "peak": 0.26077138385905185,
+              "cruise_peak": 0.26077138385905185
+            },
+            "duration_s": 10.32
+          },
+          {
+            "id": "S18_q1_crane_degraded",
+            "frames": 517,
+            "axis_violations": 188,
+            "composite_violations": 188,
+            "diagonal_axis_violations": 238,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.2030339968223582,
+              "full_rms": 0.18818589758094112,
+              "peak": 0.26077138385905185,
+              "cruise_peak": 0.26077138385905185
+            },
+            "duration_s": 10.32
+          },
+          {
+            "id": "S19_q1_quad_degraded",
+            "frames": 313,
+            "axis_violations": 260,
+            "composite_violations": 260,
+            "diagonal_axis_violations": 260,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.10148266752374578,
+              "full_rms": 0.09371823199290252,
+              "peak": 0.22250263774162193,
+              "cruise_peak": 0.22250263774162193
+            },
+            "duration_s": 6.24
+          },
+          {
+            "id": "S20_q1_follow_cut",
+            "frames": 444,
+            "axis_violations": 166,
+            "composite_violations": 166,
+            "diagonal_axis_violations": 228,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.3792323917719756,
+              "full_rms": 0.35238665362417365,
+              "peak": 1.4815013855695724,
+              "cruise_peak": 1.4815013855695724
+            },
+            "duration_s": 8.86
+          }
+        ],
+        "axis_violation_pct": 44.28283400810697,
+        "composite_violation_pct": 44.28283400810697,
+        "diagonal_axis_violations": 5050,
+        "mean_full_jerk": 0.23434857932814473,
+        "mean_cruise_jerk": 0.25820377465843797
+      },
+      "scurve_ruckig_mild": {
+        "scenarios": [
+          {
+            "id": "S01_hero_dolly_orbit",
+            "frames": 514,
+            "axis_violations": 82,
+            "composite_violations": 82,
+            "diagonal_axis_violations": 124,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.8550261695416868,
+              "full_rms": 1.5533945455027738,
+              "peak": 4.169643351044167,
+              "cruise_peak": 4.169643351044167
+            },
+            "duration_s": 10.26
+          },
+          {
+            "id": "S02_kettle_orbit_crane",
+            "frames": 420,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.3524564304871687,
+              "full_rms": 1.2473547147499666,
+              "peak": 4.163907772264542,
+              "cruise_peak": 4.163907772264542
+            },
+            "duration_s": 8.38
+          },
+          {
+            "id": "S03_under_desk_quad_reveal",
+            "frames": 344,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.8699745965273185,
+              "full_rms": 1.324422978051832,
+              "peak": 3.98412974092488,
+              "cruise_peak": 3.98412974092488
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S04_follow_cut_bench",
+            "frames": 395,
+            "axis_violations": 76,
+            "composite_violations": 76,
+            "diagonal_axis_violations": 100,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.0853884896415846,
+              "full_rms": 1.6928545161698776,
+              "peak": 3.9962092157619367,
+              "cruise_peak": 3.9962092157619367
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S05_unbox_low_dolly",
+            "frames": 325,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.5300547590201936,
+              "full_rms": 1.3689045984360306,
+              "peak": 3.9697189010770573,
+              "cruise_peak": 3.9697189010770573
+            },
+            "duration_s": 6.48
+          },
+          {
+            "id": "S06_keyboard_crane_up",
+            "frames": 355,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.6510180655999793,
+              "full_rms": 1.3449900619061412,
+              "peak": 4.125293438072782,
+              "cruise_peak": 4.125293438072782
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S07_espresso_pull_back",
+            "frames": 275,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.5300547590201936,
+              "full_rms": 1.4889945906969169,
+              "peak": 3.9697189010770573,
+              "cruise_peak": 3.9697189010770573
+            },
+            "duration_s": 5.48
+          },
+          {
+            "id": "S08_wide_180_studio_orbit",
+            "frames": 457,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.2492448167780124,
+              "full_rms": 1.1954945189384167,
+              "peak": 4.159850463395555,
+              "cruise_peak": 4.159850463395555
+            },
+            "duration_s": 9.12
+          },
+          {
+            "id": "S09_quad_crawl_and_lift",
+            "frames": 636,
+            "axis_violations": 72,
+            "composite_violations": 72,
+            "diagonal_axis_violations": 120,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.9871773327376738,
+              "full_rms": 1.3679754495677923,
+              "peak": 3.98412974092488,
+              "cruise_peak": 3.98412974092488
+            },
+            "duration_s": 12.7
+          },
+          {
+            "id": "S10_counter_clockwise_orbit",
+            "frames": 361,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.486838530435007,
+              "full_rms": 1.3464800702122097,
+              "peak": 4.169643351044231,
+              "cruise_peak": 4.169643351044231
+            },
+            "duration_s": 7.2
+          },
+          {
+            "id": "S11_natural_light_no_neck",
+            "frames": 333,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.5965303740495937,
+              "full_rms": 1.3985230564681237,
+              "peak": 4.158631791670111,
+              "cruise_peak": 4.158631791670111
+            },
+            "duration_s": 6.64
+          },
+          {
+            "id": "S12_fast_accent_dolly_orbit",
+            "frames": 374,
+            "axis_violations": 82,
+            "composite_violations": 82,
+            "diagonal_axis_violations": 124,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.2670604204317315,
+              "full_rms": 1.8118932701056618,
+              "peak": 4.121498585101901,
+              "cruise_peak": 4.121498585101901
+            },
+            "duration_s": 7.46
+          },
+          {
+            "id": "S13_craft_ceramic_orbit",
+            "frames": 391,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.4084101872215058,
+              "full_rms": 1.2883077986706575,
+              "peak": 4.147362652405285,
+              "cruise_peak": 4.147362652405285
+            },
+            "duration_s": 7.8
+          },
+          {
+            "id": "S14_english_creator_prompt",
+            "frames": 495,
+            "axis_violations": 82,
+            "composite_violations": 82,
+            "diagonal_axis_violations": 124,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.9024481329672984,
+              "full_rms": 1.5782782517143221,
+              "peak": 4.141897172600815,
+              "cruise_peak": 4.141897172600815
+            },
+            "duration_s": 9.88
+          },
+          {
+            "id": "S15_multi_cut_high_eye",
+            "frames": 395,
+            "axis_violations": 76,
+            "composite_violations": 76,
+            "diagonal_axis_violations": 100,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.0853884896415846,
+              "full_rms": 1.6928545161698776,
+              "peak": 3.9962092157619367,
+              "cruise_peak": 3.9962092157619367
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S16_gimbal_off_comparison",
+            "frames": 344,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.5300547590201936,
+              "full_rms": 1.330336143685503,
+              "peak": 3.9697189010770573,
+              "cruise_peak": 3.9697189010770573
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S17_q1_level_orbit",
+            "frames": 361,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.486838530435007,
+              "full_rms": 1.34648007021221,
+              "peak": 4.169643351044167,
+              "cruise_peak": 4.169643351044167
+            },
+            "duration_s": 7.2
+          },
+          {
+            "id": "S18_q1_crane_degraded",
+            "frames": 361,
+            "axis_violations": 46,
+            "composite_violations": 46,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.486838530435007,
+              "full_rms": 1.34648007021221,
+              "peak": 4.169643351044167,
+              "cruise_peak": 4.169643351044167
+            },
+            "duration_s": 7.2
+          },
+          {
+            "id": "S19_q1_quad_degraded",
+            "frames": 313,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 60,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.5300547590201936,
+              "full_rms": 1.3950643766646416,
+              "peak": 3.9697189010770573,
+              "cruise_peak": 3.9697189010770573
+            },
+            "duration_s": 6.24
+          },
+          {
+            "id": "S20_q1_follow_cut",
+            "frames": 395,
+            "axis_violations": 76,
+            "composite_violations": 76,
+            "diagonal_axis_violations": 100,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 2.0853884896415846,
+              "full_rms": 1.6928545161698776,
+              "peak": 3.9962092157619367,
+              "cruise_peak": 3.9962092157619367
+            },
+            "duration_s": 7.88
+          }
+        ],
+        "axis_violation_pct": 13.893373648946245,
+        "composite_violation_pct": 13.893373648946245,
+        "diagonal_axis_violations": 1572,
+        "mean_full_jerk": 1.4405969057152521,
+        "mean_cruise_jerk": 1.898812331132626
+      },
+      "scurve_ruckig_aggr": {
+        "scenarios": [
+          {
+            "id": "S01_hero_dolly_orbit",
+            "frames": 487,
+            "axis_violations": 38,
+            "composite_violations": 38,
+            "diagonal_axis_violations": 54,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 5.862800358732122,
+              "full_rms": 4.71770861403175,
+              "peak": 15.030362318897673,
+              "cruise_peak": 15.030362318897673
+            },
+            "duration_s": 9.72
+          },
+          {
+            "id": "S02_kettle_orbit_crane",
+            "frames": 392,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.090491985422244,
+              "full_rms": 3.787711273294533,
+              "peak": 15.172227619356882,
+              "cruise_peak": 15.172227619356882
+            },
+            "duration_s": 7.82
+          },
+          {
+            "id": "S03_under_desk_quad_reveal",
+            "frames": 344,
+            "axis_violations": 16,
+            "composite_violations": 16,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.0205551808165225,
+              "full_rms": 3.9419635657845324,
+              "peak": 14.70321542457187,
+              "cruise_peak": 14.70321542457187
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S04_follow_cut_bench",
+            "frames": 395,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 52,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.615979401576044,
+              "full_rms": 4.965706265594801,
+              "peak": 14.81312636847365,
+              "cruise_peak": 14.81312636847365
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S05_unbox_low_dolly",
+            "frames": 325,
+            "axis_violations": 16,
+            "composite_violations": 16,
+            "diagonal_axis_violations": 28,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 8.872267629239573,
+              "full_rms": 4.038580189572588,
+              "peak": 14.625934321263468,
+              "cruise_peak": 14.625934321263468
+            },
+            "duration_s": 6.48
+          },
+          {
+            "id": "S06_keyboard_crane_up",
+            "frames": 355,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 5.11902013270408,
+              "full_rms": 3.94974764033305,
+              "peak": 15.03000460980597,
+              "cruise_peak": 15.03000460980597
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S07_espresso_pull_back",
+            "frames": 275,
+            "axis_violations": 16,
+            "composite_violations": 16,
+            "diagonal_axis_violations": 28,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 8.872267629239573,
+              "full_rms": 4.392873004619629,
+              "peak": 14.625934321263468,
+              "cruise_peak": 14.625934321263468
+            },
+            "duration_s": 5.48
+          },
+          {
+            "id": "S08_wide_180_studio_orbit",
+            "frames": 429,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 3.7499067801658303,
+              "full_rms": 3.6158563658330807,
+              "peak": 15.150100081488608,
+              "cruise_peak": 15.150100081488608
+            },
+            "duration_s": 8.56
+          },
+          {
+            "id": "S09_quad_crawl_and_lift",
+            "frames": 636,
+            "axis_violations": 32,
+            "composite_violations": 32,
+            "diagonal_axis_violations": 52,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.553619833802136,
+              "full_rms": 4.104000912164477,
+              "peak": 14.786149978213148,
+              "cruise_peak": 14.786149978213148
+            },
+            "duration_s": 12.7
+          },
+          {
+            "id": "S10_counter_clockwise_orbit",
+            "frames": 355,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.493673187925708,
+              "full_rms": 3.9501696889057585,
+              "peak": 15.030362318897673,
+              "cruise_peak": 15.030362318897673
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S11_natural_light_no_neck",
+            "frames": 333,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.926154698961986,
+              "full_rms": 4.109645745586331,
+              "peak": 15.16680826258759,
+              "cruise_peak": 15.16680826258759
+            },
+            "duration_s": 6.64
+          },
+          {
+            "id": "S12_fast_accent_dolly_orbit",
+            "frames": 365,
+            "axis_violations": 38,
+            "composite_violations": 38,
+            "diagonal_axis_violations": 54,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 7.559407607206605,
+              "full_rms": 5.452524917959831,
+              "peak": 15.029347556086725,
+              "cruise_peak": 15.029347556086725
+            },
+            "duration_s": 7.28
+          },
+          {
+            "id": "S13_craft_ceramic_orbit",
+            "frames": 363,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.277971490527422,
+              "full_rms": 3.9230706957069055,
+              "peak": 15.108328987196288,
+              "cruise_peak": 15.108328987196288
+            },
+            "duration_s": 7.24
+          },
+          {
+            "id": "S14_english_creator_prompt",
+            "frames": 467,
+            "axis_violations": 38,
+            "composite_violations": 38,
+            "diagonal_axis_violations": 54,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.08190809638845,
+              "full_rms": 4.826472427540017,
+              "peak": 15.09277555712077,
+              "cruise_peak": 15.09277555712077
+            },
+            "duration_s": 9.32
+          },
+          {
+            "id": "S15_multi_cut_high_eye",
+            "frames": 395,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 52,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.615979401576044,
+              "full_rms": 4.965706265594801,
+              "peak": 14.81312636847365,
+              "cruise_peak": 14.81312636847365
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S16_gimbal_off_comparison",
+            "frames": 344,
+            "axis_violations": 16,
+            "composite_violations": 16,
+            "diagonal_axis_violations": 28,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 8.872267629239573,
+              "full_rms": 3.9247944681454965,
+              "peak": 14.625934321263468,
+              "cruise_peak": 14.625934321263468
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S17_q1_level_orbit",
+            "frames": 355,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.493673187925709,
+              "full_rms": 3.950169688905759,
+              "peak": 15.030362318897673,
+              "cruise_peak": 15.030362318897673
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S18_q1_crane_degraded",
+            "frames": 355,
+            "axis_violations": 22,
+            "composite_violations": 22,
+            "diagonal_axis_violations": 26,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.493673187925709,
+              "full_rms": 3.950169688905759,
+              "peak": 15.030362318897673,
+              "cruise_peak": 15.030362318897673
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S19_q1_quad_degraded",
+            "frames": 313,
+            "axis_violations": 16,
+            "composite_violations": 16,
+            "diagonal_axis_violations": 28,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 8.872267629239573,
+              "full_rms": 4.115757490487775,
+              "peak": 14.625934321263468,
+              "cruise_peak": 14.625934321263468
+            },
+            "duration_s": 6.24
+          },
+          {
+            "id": "S20_q1_follow_cut",
+            "frames": 395,
+            "axis_violations": 36,
+            "composite_violations": 36,
+            "diagonal_axis_violations": 52,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 6.615979401576044,
+              "full_rms": 4.965706265594801,
+              "peak": 14.81312636847365,
+              "cruise_peak": 14.81312636847365
+            },
+            "duration_s": 7.88
+          }
+        ],
+        "axis_violation_pct": 6.603794890237732,
+        "composite_violation_pct": 6.603794890237732,
+        "diagonal_axis_violations": 716,
+        "mean_full_jerk": 4.2824167587280835,
+        "mean_cruise_jerk": 6.152993222509547
+      },
+      "raised_min_jerk_composite": {
+        "scenarios": [
+          {
+            "id": "S01_hero_dolly_orbit",
+            "frames": 536,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 128,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.723249053037336,
+              "full_rms": 84.15895125540374,
+              "peak": 803.0452986238498,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 10.7
+          },
+          {
+            "id": "S02_kettle_orbit_crane",
+            "frames": 460,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 110,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.16482396799433693,
+              "full_rms": 75.03881132021064,
+              "peak": 803.0287866427021,
+              "cruise_peak": 0.2172921306010009
+            },
+            "duration_s": 9.18
+          },
+          {
+            "id": "S03_under_desk_quad_reveal",
+            "frames": 344,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 156,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.1537344787338502,
+              "full_rms": 59.46895735612215,
+              "peak": 550.0579316457391,
+              "cruise_peak": 0.3359739290664798
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S04_follow_cut_bench",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 107,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S05_unbox_low_dolly",
+            "frames": 325,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 98,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 61.17529421077742,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.48
+          },
+          {
+            "id": "S06_keyboard_crane_up",
+            "frames": 355,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 74,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.2503199294333124,
+              "full_rms": 85.46586158729389,
+              "peak": 803.0654841802923,
+              "cruise_peak": 0.36896601168487253
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S07_espresso_pull_back",
+            "frames": 275,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 98,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 66.54202365030382,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 5.48
+          },
+          {
+            "id": "S08_wide_180_studio_orbit",
+            "frames": 515,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 132,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.13930105864022363,
+              "full_rms": 70.90379580795349,
+              "peak": 803.0198060990841,
+              "cruise_peak": 0.19020780391789727
+            },
+            "duration_s": 10.28
+          },
+          {
+            "id": "S09_quad_crawl_and_lift",
+            "frames": 636,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 226,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.3876787549184196,
+              "full_rms": 61.751023883329104,
+              "peak": 550.2315981955095,
+              "cruise_peak": 1.309068174227962
+            },
+            "duration_s": 12.7
+          },
+          {
+            "id": "S10_counter_clockwise_orbit",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 88,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199151,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521805664
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S11_natural_light_no_neck",
+            "frames": 333,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 74,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.26421959736143596,
+              "full_rms": 88.26056249977687,
+              "peak": 803.065037330762,
+              "cruise_peak": 0.3671288224022244
+            },
+            "duration_s": 6.64
+          },
+          {
+            "id": "S12_fast_accent_dolly_orbit",
+            "frames": 365,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 84,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 1.0688681886403388,
+              "full_rms": 102.05190750560011,
+              "peak": 803.1822418250272,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 7.28
+          },
+          {
+            "id": "S13_craft_ceramic_orbit",
+            "frames": 422,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 100,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.1828778467908177,
+              "full_rms": 78.35866844868438,
+              "peak": 803.0354230066689,
+              "cruise_peak": 0.2365275847971146
+            },
+            "duration_s": 8.42
+          },
+          {
+            "id": "S14_english_creator_prompt",
+            "frames": 511,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 122,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.7542634981927699,
+              "full_rms": 86.19980207525718,
+              "peak": 803.0533883608573,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 10.2
+          },
+          {
+            "id": "S15_multi_cut_high_eye",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 107,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S16_gimbal_off_comparison",
+            "frames": 344,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 98,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 59.45169961600857,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S17_q1_level_orbit",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 88,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199107,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521808686
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S18_q1_crane_degraded",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 88,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199107,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521808686
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S19_q1_quad_degraded",
+            "frames": 313,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 98,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 62.34435459047981,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.24
+          },
+          {
+            "id": "S20_q1_follow_cut",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 107,
+            "diagonal_peak_delta_mps": 0.0,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          }
+        ],
+        "axis_violation_pct": 0.0,
+        "composite_violation_pct": 0.0,
+        "diagonal_axis_violations": 2183,
+        "mean_full_jerk": 76.03816223243028,
+        "mean_cruise_jerk": 0.935541904092584
+      },
+      "raised_min_jerk_per_axis": {
+        "scenarios": [
+          {
+            "id": "S01_hero_dolly_orbit",
+            "frames": 536,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11364657678267368,
+            "world_jerk": {
+              "cruise_rms": 0.723249053037336,
+              "full_rms": 84.15895125540374,
+              "peak": 803.0452986238498,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 10.7
+          },
+          {
+            "id": "S02_kettle_orbit_crane",
+            "frames": 460,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.05939411310659429,
+            "world_jerk": {
+              "cruise_rms": 0.16482396799433693,
+              "full_rms": 75.03881132021064,
+              "peak": 803.0287866427021,
+              "cruise_peak": 0.2172921306010009
+            },
+            "duration_s": 9.18
+          },
+          {
+            "id": "S03_under_desk_quad_reveal",
+            "frames": 344,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11386399548027096,
+            "world_jerk": {
+              "cruise_rms": 0.1537344787338502,
+              "full_rms": 59.46895735612215,
+              "peak": 550.0579316457391,
+              "cruise_peak": 0.3359739290664798
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S04_follow_cut_bench",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11385125712701506,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S05_unbox_low_dolly",
+            "frames": 325,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11384013987140025,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 61.17529421077742,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.48
+          },
+          {
+            "id": "S06_keyboard_crane_up",
+            "frames": 355,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.05938677358130409,
+            "world_jerk": {
+              "cruise_rms": 0.2503199294333124,
+              "full_rms": 85.46586158729389,
+              "peak": 803.0654841802923,
+              "cruise_peak": 0.36896601168487253
+            },
+            "duration_s": 7.08
+          },
+          {
+            "id": "S07_espresso_pull_back",
+            "frames": 275,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11384013987140025,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 66.54202365030382,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 5.48
+          },
+          {
+            "id": "S08_wide_180_studio_orbit",
+            "frames": 515,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.05939590921968588,
+            "world_jerk": {
+              "cruise_rms": 0.13930105864022363,
+              "full_rms": 70.90379580795349,
+              "peak": 803.0198060990841,
+              "cruise_peak": 0.19020780391789727
+            },
+            "duration_s": 10.28
+          },
+          {
+            "id": "S09_quad_crawl_and_lift",
+            "frames": 636,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11386399548027096,
+            "world_jerk": {
+              "cruise_rms": 0.3876787549184196,
+              "full_rms": 61.751023883329104,
+              "peak": 550.2315981955095,
+              "cruise_peak": 1.309068174227962
+            },
+            "duration_s": 12.7
+          },
+          {
+            "id": "S10_counter_clockwise_orbit",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.059390810702362906,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199151,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521805664
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S11_natural_light_no_neck",
+            "frames": 333,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.05938686295146678,
+            "world_jerk": {
+              "cruise_rms": 0.26421959736143596,
+              "full_rms": 88.26056249977687,
+              "peak": 803.065037330762,
+              "cruise_peak": 0.3671288224022244
+            },
+            "duration_s": 6.64
+          },
+          {
+            "id": "S12_fast_accent_dolly_orbit",
+            "frames": 365,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11364657678267368,
+            "world_jerk": {
+              "cruise_rms": 1.0688681886403388,
+              "full_rms": 102.05190750560011,
+              "peak": 803.1822418250272,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 7.28
+          },
+          {
+            "id": "S13_craft_ceramic_orbit",
+            "frames": 422,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.05939278583059304,
+            "world_jerk": {
+              "cruise_rms": 0.1828778467908177,
+              "full_rms": 78.35866844868438,
+              "peak": 803.0354230066689,
+              "cruise_peak": 0.2365275847971146
+            },
+            "duration_s": 8.42
+          },
+          {
+            "id": "S14_english_creator_prompt",
+            "frames": 511,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11364657678267368,
+            "world_jerk": {
+              "cruise_rms": 0.7542634981927699,
+              "full_rms": 86.19980207525718,
+              "peak": 803.0533883608573,
+              "cruise_peak": 4.044433593749855
+            },
+            "duration_s": 10.2
+          },
+          {
+            "id": "S15_multi_cut_high_eye",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11385125712701506,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          },
+          {
+            "id": "S16_gimbal_off_comparison",
+            "frames": 344,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11384013987140025,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 59.45169961600857,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.86
+          },
+          {
+            "id": "S17_q1_level_orbit",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.059390810702362906,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199107,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521808686
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S18_q1_crane_degraded",
+            "frames": 383,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.059390810702362906,
+            "world_jerk": {
+              "cruise_rms": 0.21076258392199107,
+              "full_rms": 82.26949754116764,
+              "peak": 803.0452986238498,
+              "cruise_peak": 0.2671472521808686
+            },
+            "duration_s": 7.64
+          },
+          {
+            "id": "S19_q1_quad_degraded",
+            "frames": 313,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11384013987140025,
+            "world_jerk": {
+              "cruise_rms": 0.37237053636550155,
+              "full_rms": 62.34435459047981,
+              "peak": 550.142294944933,
+              "cruise_peak": 0.7887186604441099
+            },
+            "duration_s": 6.24
+          },
+          {
+            "id": "S20_q1_follow_cut",
+            "frames": 395,
+            "axis_violations": 0,
+            "composite_violations": 0,
+            "diagonal_axis_violations": 0,
+            "diagonal_peak_delta_mps": 0.11385125712701506,
+            "world_jerk": {
+              "cruise_rms": 4.16657727029362,
+              "full_rms": 77.59434607263381,
+              "peak": 559.4625305027625,
+              "cruise_peak": 31.871891512627453
+            },
+            "duration_s": 7.88
+          }
+        ],
+        "axis_violation_pct": 0.0,
+        "composite_violation_pct": 0.0,
+        "diagonal_axis_violations": 0,
+        "mean_full_jerk": 76.03816223243028,
+        "mean_cruise_jerk": 0.935541904092584
+      }
+    },
+    "bounds": {
+      "scurve_ruckig_mild": {
+        "a_max": 0.8,
+        "j_max": 4.0,
+        "T_dz_min_s": 0.31622776601683794
+      },
+      "scurve_ruckig_aggr": {
+        "a_max": 2.0,
+        "j_max": 15.0,
+        "T_dz_min_s": 0.16329931618554522
+      }
+    }
+  },
+  "monte_carlo": {
+    "evidence_tag": "OFFLINE_PAIRED_SIMULATION",
+    "seed": 20261214,
+    "pairs": 800,
+    "load_kg": 0.59,
+    "scenarios": {
+      "S01_hero_dolly_orbit": {
+        "open_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.1920082763654726,
+            "p95": 0.293720433855435,
+            "worst": 0.32830579822505335
+          },
+          "heading_rmse_deg": {
+            "p50": 4.193185490940176,
+            "p95": 9.271527786202185,
+            "worst": 10.970164539457427
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.05007870411786719
+        },
+        "closed_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.03931738278819308,
+            "p95": 0.08984244298820575,
+            "worst": 0.09793536863658263
+          },
+          "heading_rmse_deg": {
+            "p50": 0.3216690880438954,
+            "p95": 0.43423280718937346,
+            "worst": 0.4920299272528909
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.2983030632636299
+        }
+      },
+      "S03_under_desk_quad_reveal": {
+        "open_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.10341047333949338,
+            "p95": 0.1820320854273781,
+            "worst": 0.19632581026522097
+          },
+          "heading_rmse_deg": {
+            "p50": 1.3734901537761814,
+            "p95": 2.5025907005760653,
+            "worst": 2.580384208503541
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.26768948707332807
+        },
+        "closed_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.009823562261539203,
+            "p95": 0.012534080686775211,
+            "worst": 0.013275921900621676
+          },
+          "heading_rmse_deg": {
+            "p50": 0.4092707413996836,
+            "p95": 0.4548214334499764,
+            "worst": 0.5067131369906723
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.3747869102523589
+        }
+      },
+      "S04_follow_cut_bench": {
+        "open_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.14761199493922683,
+            "p95": 0.2846001327226271,
+            "worst": 0.2999018039531685
+          },
+          "heading_rmse_deg": {
+            "p50": 2.1370828182284387,
+            "p95": 4.001478179880796,
+            "worst": 4.150393446353646
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.33808921260681046
+        },
+        "closed_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.01996575584648802,
+            "p95": 0.060476874262824984,
+            "worst": 0.06624063544147937
+          },
+          "heading_rmse_deg": {
+            "p50": 0.3995160716185083,
+            "p95": 0.4497914463518858,
+            "worst": 0.5558068379091189
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.44234676963190067
+        }
+      },
+      "S09_quad_crawl_and_lift": {
+        "open_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.09101582056645544,
+            "p95": 0.1550435274260514,
+            "worst": 0.16364865150377678
+          },
+          "heading_rmse_deg": {
+            "p50": 1.1384700201855147,
+            "p95": 2.183682792611729,
+            "worst": 2.317955432429778
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.2665882162784341
+        },
+        "closed_loop": {
+          "trials": 200,
+          "rmse_m": {
+            "p50": 0.012064885016779017,
+            "p95": 0.015376026883838219,
+            "worst": 0.01637933268267057
+          },
+          "heading_rmse_deg": {
+            "p50": 0.527657009262009,
+            "p95": 0.6044621526361457,
+            "worst": 0.6292396270105733
+          },
+          "collisions": 0,
+          "collision_rate": 0.0,
+          "deadzone_violations": 0,
+          "min_clearance_m": 0.3074899401382658
+        }
+      }
+    },
+    "open_loop": {
+      "trials": 800,
+      "rmse_m": {
+        "p50": 0.12525084846940665,
+        "p95": 0.27619113874732015,
+        "worst": 0.32830579822505335
+      },
+      "heading_rmse_deg": {
+        "p50": 1.7635463106885798,
+        "p95": 6.89314596746459,
+        "worst": 10.970164539457427
+      },
+      "collisions": 0,
+      "collision_rate": 0.0,
+      "deadzone_violations": 0,
+      "min_clearance_m": 0.05007870411786719
+    },
+    "closed_loop": {
+      "trials": 800,
+      "rmse_m": {
+        "p50": 0.012661720487068607,
+        "p95": 0.06600961262750946,
+        "worst": 0.09793536863658263
+      },
+      "heading_rmse_deg": {
+        "p50": 0.39790929917215834,
+        "p95": 0.5811275899705648,
+        "worst": 0.6292396270105733
+      },
+      "collisions": 0,
+      "collision_rate": 0.0,
+      "deadzone_violations": 0,
+      "min_clearance_m": 0.2983030632636299
+    }
+  },
+  "isolation_2dof": {
+    "evidence_tag": "OFFLINE_DYNAMICS_MODEL",
+    "note": "平移和角度分立报告、待赛程二 W2 标定",
+    "frequency_hz": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0,
+      11.5,
+      12.0,
+      12.5,
+      13.0,
+      13.5,
+      14.0,
+      14.5,
+      15.0,
+      15.5,
+      16.0,
+      16.5,
+      17.0,
+      17.5,
+      18.0,
+      18.5,
+      19.0,
+      19.5,
+      20.0,
+      20.5,
+      21.0,
+      21.5,
+      22.0,
+      22.5,
+      23.0,
+      23.5,
+      24.0,
+      24.5,
+      25.0,
+      25.5,
+      26.0,
+      26.5,
+      27.0,
+      27.5,
+      28.0,
+      28.5,
+      29.0,
+      29.5,
+      30.0,
+      30.5,
+      31.0,
+      31.5,
+      32.0,
+      32.5,
+      33.0,
+      33.5,
+      34.0,
+      34.5,
+      35.0,
+      35.5,
+      36.0,
+      36.5,
+      37.0,
+      37.5,
+      38.0,
+      38.5,
+      39.0,
+      39.5,
+      40.0,
+      40.5,
+      41.0,
+      41.5,
+      42.0,
+      42.5,
+      43.0,
+      43.5,
+      44.0,
+      44.5,
+      45.0,
+      45.5,
+      46.0,
+      46.5,
+      47.0,
+      47.5,
+      48.0,
+      48.5,
+      49.0,
+      49.5,
+      50.0
+    ],
+    "candidates": {
+      "40A_soft": {
+        "static_sag_m": 0.002786931818181818,
+        "natural_hz": [
+          9.548150350458716,
+          63.68014623518287
+        ],
+        "H_m": [
+          1.0028107631674217,
+          1.011326597192773,
+          1.025803983939664,
+          1.0466905896876237,
+          1.0746581335238758,
+          1.1106539855392443,
+          1.1559781524329749,
+          1.2123958656864127,
+          1.2823008245866978,
+          1.3689499019847036,
+          1.4767937550225743,
+          1.6119165444381522,
+          1.782525816576305,
+          1.9991444838766548,
+          2.273157195923757,
+          2.6093654695761574,
+          2.9820612971902505,
+          3.288534319228085,
+          3.3506017951948817,
+          3.095412578926011,
+          2.669117227389461,
+          2.241661395911105,
+          1.8827886161174825,
+          1.5985309929195077,
+          1.3758029566141385,
+          1.2000304422025174,
+          1.0594570370841325,
+          0.9453719625699762,
+          0.8514599688208363,
+          0.7731371406855674,
+          0.7070420283842774,
+          0.6506757758920667,
+          0.6021535110171778,
+          0.5600329146388756,
+          0.5231951266922816,
+          0.4907610525271129,
+          0.46203176848740557,
+          0.43644550769544005,
+          0.413546195079085,
+          0.39296013246180683,
+          0.37437851012898327,
+          0.3575441367025404,
+          0.3422412602650778,
+          0.32828768106621486,
+          0.31552858163705966,
+          0.30383165731660805,
+          0.29308324103655614,
+          0.28318519526037056,
+          0.27405240095749395,
+          0.2656107149966757,
+          0.2577952978665474,
+          0.2505492362904747,
+          0.24382240227210603,
+          0.23757050292340334,
+          0.23175428518249988,
+          0.22633886701139225,
+          0.2212931724441897,
+          0.2165894523531735,
+          0.21220287632037418,
+          0.20811118377579743,
+          0.20429438476129888,
+          0.20073450243072954,
+          0.19741535080050743,
+          0.19432234239521073,
+          0.19144232134777286,
+          0.1887634182579663,
+          0.18627492372074236,
+          0.18396717793473383,
+          0.18183147421211174,
+          0.1798599745507981,
+          0.17804563571210258,
+          0.1763821444817417,
+          0.1748638609883901,
+          0.17348576911814753,
+          0.1722434332010076,
+          0.17113296026091332,
+          0.1701509672177262,
+          0.16929455251014186,
+          0.1685612716753705,
+          0.16794911647584038,
+          0.16745649720639388,
+          0.16708222784810153,
+          0.16682551375717256,
+          0.1666859415893081,
+          0.16666347116058283,
+          0.16675842893438708,
+          0.1669715027983602,
+          0.16730373775313254,
+          0.16775653207274868,
+          0.16833163341053067,
+          0.16903113420823948,
+          0.1698574656135632,
+          0.17081338891217096,
+          0.17190198322455288,
+          0.17312662789065086,
+          0.17449097754981982,
+          0.1759989273993841,
+          0.17765456545773214,
+          0.17946210783969596,
+          0.18142581204235092
+        ],
+        "translation": {
+          "wheel": {
+            "rms_ratio": 0.4531472735456957,
+            "attenuation_db": 6.875212573715224
+          },
+          "quad": {
+            "rms_ratio": 0.6767539119893532,
+            "attenuation_db": 3.3913845020474147
+          }
+        }
+      },
+      "70A_hard_ref": {
+        "static_sag_m": 0.0006383931818181818,
+        "natural_hz": [
+          20.58965297167997,
+          68.96894088286331
+        ],
+        "H_m": [
+          1.000642639888066,
+          1.0025749842784086,
+          1.0058103817388693,
+          1.0103713301416641,
+          1.0162898601943722,
+          1.02360808907761,
+          1.0323789618691734,
+          1.0426672049718102,
+          1.0545505235586157,
+          1.0681210845643676,
+          1.0834873385741233,
+          1.1007762488692316,
+          1.1201360149209314,
+          1.1417394021680658,
+          1.1657878218759627,
+          1.1925163468517097,
+          1.2221999043862393,
+          1.2551609620172173,
+          1.2917791215806425,
+          1.3325031724352399,
+          1.3778663396927449,
+          1.4285057175862257,
+          1.4851872297680215,
+          1.5488379465943138,
+          1.6205882682023707,
+          1.7018274222126863,
+          1.794277010443488,
+          1.9000890454497725,
+          2.02197703434998,
+          2.163390870186731,
+          2.328747309805246,
+          2.5237237196782267,
+          2.755602367628805,
+          3.03358526828571,
+          3.36880483815796,
+          3.7732335087125453,
+          4.255425351145867,
+          4.808556020235296,
+          5.384520146116658,
+          5.860440392193649,
+          6.054134430958021,
+          5.858036946888679,
+          5.358430522873139,
+          4.741815046475073,
+          4.14515850610045,
+          3.624774458413585,
+          3.189506230734129,
+          2.830082802292016,
+          2.533140166071942,
+          2.286241597777747,
+          2.079151610323509,
+          1.9038160206341235,
+          1.7539920917590919,
+          1.6248498421526985,
+          1.5126354098772454,
+          1.4144092575412783,
+          1.3278490654576696,
+          1.2511030222513866,
+          1.182680782298923,
+          1.121372115660519,
+          1.0661858256409396,
+          1.0163035247937011,
+          0.9710443586934003,
+          0.9298378513604729,
+          0.8922028227275904,
+          0.8577308830767805,
+          0.8260734062156114,
+          0.7969311684805358,
+          0.7700460470700553,
+          0.74519432159581,
+          0.7221812331260045,
+          0.7008365366429042,
+          0.6810108436900096,
+          0.6625725976837524,
+          0.6454055589370506,
+          0.6294067027847581,
+          0.6144844544123695,
+          0.6005571996000132,
+          0.5875520227284384,
+          0.575403632884305,
+          0.5640534463682675,
+          0.5534487998156822,
+          0.54354227283674,
+          0.5342911028365092,
+          0.525656677688913,
+          0.5176040943679934,
+          0.5101017736053001,
+          0.5031211222371413,
+          0.4966362362023902,
+          0.4906236382072472,
+          0.48506204493221794,
+          0.4799321593533828,
+          0.4752164843120406,
+          0.47089915391530424,
+          0.4669657797017193,
+          0.4634033087731413,
+          0.46019989128653416,
+          0.4573447548240976,
+          0.4548280832222211,
+          0.45264089744264935
+        ],
+        "translation": {
+          "wheel": {
+            "rms_ratio": 3.5494891251755223,
+            "attenuation_db": -11.003316998661134
+          },
+          "quad": {
+            "rms_ratio": 3.2715276262525084,
+            "attenuation_db": -10.29501184056085
+          }
+        }
+      }
+    },
+    "S_theta": [
+      0.04000488251743116,
+      0.040078049246974654,
+      0.04039357988513179,
+      0.04123113174057387,
+      0.04294387470616688,
+      0.045895537956675385,
+      0.05038253123022856,
+      0.0565814929644685,
+      0.06454935600895219,
+      0.07426205071135221,
+      0.08565902441344005,
+      0.09867402182089123,
+      0.11325040855469706,
+      0.1293465233691179,
+      0.1469362564299309,
+      0.1660079215148922,
+      0.1865628507225275,
+      0.20861425629329952,
+      0.23218650852823638,
+      0.2573148285554871,
+      0.2840453519830384,
+      0.3124355188368825,
+      0.3425547586743352,
+      0.3744854566008539,
+      0.408324202620186,
+      0.4441833427519796,
+      0.4821928662108264,
+      0.5225026796308965,
+      0.5652853380254387,
+      0.6107393242788187,
+      0.6590929961667339,
+      0.7106093543347715,
+      0.7655918291808126,
+      0.8243913430634138,
+      0.8874149821079494,
+      0.9551367167848746,
+      1.0281107534567004,
+      1.1069882964129565,
+      1.1925387755425916,
+      1.2856769848971725,
+      1.3874981373488067,
+      1.4993236566100434,
+      1.6227617370027303,
+      1.7597885254156624,
+      1.9128585864676815,
+      2.085057725071613,
+      2.280318348845935,
+      2.503729312092673,
+      2.761992226904737,
+      3.064111561446701,
+      3.422470558435467,
+      3.854568808974002,
+      4.385946376426232,
+      5.055350595420531,
+      5.924415277881666,
+      7.097128725100678,
+      8.76256150858095,
+      11.299194332164863,
+      15.561914513211162,
+      23.7008134438131,
+      38.737818823544465,
+      38.30401649243284,
+      24.037169766126457,
+      16.376408656811883,
+      12.31003146381721,
+      9.866334046041501,
+      8.251284530393388,
+      7.108860432438175,
+      6.259516466169439,
+      5.603801350780248,
+      5.082448946641961,
+      4.658039948283595,
+      4.30582349108033,
+      4.008791458085768,
+      3.7548785919603094,
+      3.5352926677651655,
+      3.3434773261646358,
+      3.1744450640272355,
+      3.024335171305059,
+      2.890112950662895,
+      2.769360275059619,
+      2.6601267217626403,
+      2.560821804700907,
+      2.470135663297065,
+      2.3869798189099534,
+      2.310442319707733,
+      2.2397533588095926,
+      2.174258621625158,
+      2.113398409801293,
+      2.0566911329395317,
+      2.0037201384793266,
+      1.954123118333128,
+      1.9075835229779181,
+      1.8638235529857545,
+      1.822598400075019,
+      1.78369148538935,
+      1.7469104992732665,
+      1.7120840895040432,
+      1.6790590774367486,
+      1.6476981064569234
+    ],
+    "angular": {
+      "wheel": {
+        "rms_ratio": 0.05503791922753392,
+        "attenuation_db": 25.186759869390585
+      },
+      "quad": {
+        "rms_ratio": 0.0752555613788345,
+        "attenuation_db": 22.46922800454469
+      }
+    }
+  },
+  "fault_matrix": {
+    "cases": [
+      {
+        "id": "F01",
+        "fault": "source preemption",
+        "passed": true
+      },
+      {
+        "id": "F02",
+        "fault": "stale generation",
+        "passed": true
+      },
+      {
+        "id": "F03",
+        "fault": "reversed timestamp",
+        "passed": true
+      },
+      {
+        "id": "F04",
+        "fault": "wrong action",
+        "passed": true
+      },
+      {
+        "id": "F05",
+        "fault": "wrong source",
+        "passed": true
+      },
+      {
+        "id": "F06",
+        "fault": "transition timeout",
+        "passed": true
+      },
+      {
+        "id": "F07",
+        "fault": "switch not ready",
+        "passed": true
+      },
+      {
+        "id": "F08",
+        "fault": "rate limit retry",
+        "passed": true
+      },
+      {
+        "id": "F09",
+        "fault": "publish timeout",
+        "passed": true
+      },
+      {
+        "id": "F10",
+        "fault": "stream mismatch",
+        "passed": true
+      },
+      {
+        "id": "F11",
+        "fault": "publish failure",
+        "passed": true
+      },
+      {
+        "id": "F12",
+        "fault": "tilt",
+        "passed": true
+      },
+      {
+        "id": "F13",
+        "fault": "overcurrent",
+        "passed": true
+      },
+      {
+        "id": "F14",
+        "fault": "low battery",
+        "passed": true
+      },
+      {
+        "id": "F15",
+        "fault": "low confidence ASR",
+        "passed": true
+      }
+    ],
+    "passed": 15,
+    "total": 15
+  }
+}

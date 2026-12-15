@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" width="1600" height="980">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; }
+      .t-title { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 26px; font-weight: 700; fill: #111827; }
+      .t-sub { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 13.5px; font-weight: 400; fill: #4B5563; }
+      .t-sec { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 15.5px; font-weight: 700; fill: #111827; }
+      .t-lbl { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 12.5px; font-weight: 600; fill: #1F2937; }
+      .t-body { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 11.5px; font-weight: 400; fill: #374151; }
+      .t-sm { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 10.5px; font-weight: 500; fill: #6B7280; }
+      .t-num { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; font-size: 12px; font-weight: 600; fill: #111827; }
+      .t-badge { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; font-size: 11px; font-weight: 600; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#374151"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D95F26"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1D4ED8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" fill="#FFFFFF"/>
+  <!-- Top Header Strip -->
+  <rect x="0" y="0" width="1600" height="82" fill="#FAFAF8"/>
+  <line x1="0" y1="82" x2="1600" y2="82" stroke="#E5E7EB" stroke-width="1.2"/>
+  <rect x="36" y="22" width="5" height="38" rx="2.5" fill="#D95F26"/>
+  <text x="54" y="45" class="t-title">图 2 · 避死区运动学、双顶空门禁与二自由度隔振频响分析</text>
+  <text x="54" y="68" class="t-sub">统一桥桌双顶空几何（desk_62 准入 vs desk_42 拒入）与 2-DOF 隔振/无刷云台分立传递模型（40A 软垫 vs 70A 硬垫）</text>
+  <rect x="1166" y="25" width="398" height="30" rx="6" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1"/>
+  <text x="1365" y="44" text-anchor="middle" class="t-badge" fill="#9A3412">OFFLINE_DYNAMICS_MODEL · W2 PSD CALIBRATION PENDING</text>
+
+  <rect x="36" y="104" width="836" height="382" rx="12" fill="#FAFAF8" stroke="#E5E7EB" stroke-width="1.2"/>
+  <text x="58" y="134" class="t-sec">A. T1 Pro 升降/四足双构型顶空门禁与 Q1 88 cm 诚实降级包络</text>
+  <text x="58" y="153" class="t-sm">四足顶部包络 0.50 m（机身 0.46 m + 云台 0.04 m）+ 安全裕度 0.08 m = 0.58 m 准入门槛 · 开跨桥桌内净宽 1.28 m</text>
+
+  <!-- Sub-card 1: desk_62 PASS -->
+  <rect x="56" y="170" width="262" height="296" rx="9" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.3"/>
+  <rect x="56" y="170" width="262" height="28" rx="9" fill="#ECFDF5"/>
+  <text x="68" y="189" class="t-lbl" fill="#065F46">desk_62 · 62 cm 桥桌（PASS）</text>
+  <!-- Floor line -->
+  <line x1="72" y1="392" x2="302" y2="392" stroke="#9CA3AF" stroke-width="1.5"/>
+  <!-- Open-span bridge table (z=0.62..0.68 -> scale 1m = 190px, floor y=392 -> 0.62m = 274) -->
+  <rect x="86" y="262" width="166" height="12" rx="2" fill="#92400E"/>
+  <rect x="86" y="274" width="14" height="118" fill="#78350F"/>
+  <rect x="238" y="274" width="14" height="118" fill="#78350F"/>
+  <!-- Threshold dashed line 0.58m -> y=282 -->
+  <line x1="74" y1="282" x2="298" y2="282" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="258" y="278" class="mono" font-size="9.5" fill="#059669">0.58m</text>
+  <!-- Quadruped inside bay (h=0.50m -> top at y=297) -->
+  <rect x="132" y="308" width="74" height="52" rx="8" fill="#1E293B"/>
+  <rect x="155" y="297" width="28" height="11" rx="3" fill="#D95F26"/>
+  <line x1="142" y1="360" x2="138" y2="392" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="196" y1="360" x2="200" y2="392" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <text x="169" y="338" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#F8FAFC">四足 46cm</text>
+  <!-- Clearance bracket +4cm -->
+  <text x="169" y="253" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#065F46">顶空 62cm ≥ 58cm (+4cm)</text>
+  <text x="72" y="416" class="t-body" fill="#065F46">• 探入至 y=0.05 m 极低仰拍</text>
+  <text x="72" y="434" class="t-body" fill="#374151">• 必须退至 y≥1.02 m 后方可切</text>
+  <text x="72" y="450" class="t-body" fill="#374151">  回双足抬升（防顶撞桌底）</text>
+
+  <!-- Sub-card 2: desk_42 BLOCKED -->
+  <rect x="330" y="170" width="262" height="296" rx="9" fill="#FFFFFF" stroke="#FECACA" stroke-width="1.3"/>
+  <rect x="330" y="170" width="262" height="28" rx="9" fill="#FEF2F2"/>
+  <text x="342" y="189" class="t-lbl" fill="#991B1B">desk_42 · 42 cm 矮桌（BLOCKED）</text>
+  <line x1="346" y1="392" x2="576" y2="392" stroke="#9CA3AF" stroke-width="1.5"/>
+  <!-- Low bridge table (0.42m -> y=312) -->
+  <rect x="358" y="300" width="136" height="12" rx="2" fill="#92400E"/>
+  <rect x="358" y="312" width="13" height="80" fill="#78350F"/>
+  <rect x="481" y="312" width="13" height="80" fill="#78350F"/>
+  <!-- Red block X inside under-desk -->
+  <line x1="406" y1="334" x2="446" y2="372" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <line x1="446" y1="334" x2="406" y2="372" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <!-- Quadruped retreated to front y=1.02m -->
+  <rect x="506" y="308" width="60" height="52" rx="8" fill="#1E293B"/>
+  <rect x="522" y="297" width="26" height="11" rx="3" fill="#D95F26"/>
+  <line x1="516" y1="360" x2="512" y2="392" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="556" y1="360" x2="560" y2="392" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 498 340 L 504 340" stroke="#DC2626" stroke-width="2"/>
+  <text x="458" y="253" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#991B1B">顶空 42cm &lt; 58cm (-16cm)</text>
+  <text x="458" y="272" text-anchor="middle" class="t-sm" fill="#DC2626">自动触发 HEADROOM_BLOCKED</text>
+  <text x="346" y="416" class="t-body" fill="#991B1B">• 拒绝钻入，防止云台顶撞桌板</text>
+  <text x="346" y="434" class="t-body" fill="#374151">• 自动降级到台前 y=1.02 m</text>
+  <text x="346" y="450" class="t-body" fill="#374151">  执行 46 cm 低机位静态仰拍</text>
+
+  <!-- Sub-card 3: Biped 54-100cm vs Q1 88cm -->
+  <rect x="604" y="170" width="248" height="296" rx="9" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <rect x="604" y="170" width="248" height="28" rx="9" fill="#EFF6FF"/>
+  <text x="616" y="189" class="t-lbl" fill="#1E3A8A">T1 升降摇臂 vs Q1 诚实降级</text>
+  <line x1="622" y1="392" x2="836" y2="392" stroke="#9CA3AF" stroke-width="1.5"/>
+  <!-- T1 Pro vertical crane envelope 54-100cm (1.00m -> y=202, 0.54m -> y=289) -->
+  <rect x="646" y="216" width="54" height="176" rx="6" fill="#FFF7ED" stroke="#FDBA74" stroke-dasharray="4 3"/>
+  <line x1="673" y1="222" x2="673" y2="294" stroke="#D95F26" stroke-width="3" marker-start="url(#arr-orange)" marker-end="url(#arr-orange)"/>
+  <text x="673" y="211" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#D95F26">100cm</text>
+  <text x="673" y="314" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#D95F26">54cm</text>
+  <text x="673" y="380" text-anchor="middle" class="t-lbl">T1 Pro</text>
+
+  <!-- Q1 fixed 88cm (0.88m -> y=236) -->
+  <rect x="748" y="238" width="54" height="154" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <line x1="734" y1="238" x2="816" y2="238" stroke="#1D4ED8" stroke-width="2.2"/>
+  <text x="775" y="230" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#1D4ED8">定高 88cm</text>
+  <text x="775" y="380" text-anchor="middle" class="t-lbl">Q1 降级</text>
+
+  <text x="620" y="416" class="t-body" fill="#1E3A8A">• T1：54→100 cm 连续摇臂升降</text>
+  <text x="620" y="434" class="t-body" fill="#374151">• Q1：锁 88 cm + 走 1002 步态</text>
+  <text x="620" y="450" class="t-body" fill="#374151">  明示 degraded_mode=true</text>
+
+  <rect x="890" y="104" width="674" height="382" rx="12" fill="#FAFAF8" stroke="#E5E7EB" stroke-width="1.2"/>
+  <text x="912" y="134" class="t-sec">B. 避死区抬升 Minimum-Jerk 速度包络与数学下界</text>
+  <text x="912" y="153" class="t-sm">SDK 下发速度落在 (0, 0.20) m/s 时易发生底盘静摩擦抖动或吞帧，抬升至 ≥0.22 m/s 消除全部死区违约</text>
+
+  <rect x="910" y="170" width="634" height="296" rx="9" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Deadzone danger band (0 .. 0.20 m/s) -->
+  <rect x="946" y="354.6" width="584" height="59.4" fill="#FEE2E2" opacity="0.65"/>
+  <text x="1522" y="376.6" text-anchor="end" class="sans" font-size="11" font-weight="700" fill="#B91C1C">死区禁带 (0, 0.20) m/s</text>
+  <text x="1522" y="392.6" text-anchor="end" class="t-sm" fill="#991B1B">朴素规划 44.28% 帧落入此区</text>
+
+  <!-- Safe floor 0.22 m/s & cap 0.65 m/s lines -->
+  <line x1="946" y1="348.6" x2="1530" y2="348.6" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="940" y="345.6" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#0F766E">0.22</text>
+  <line x1="946" y1="220.8" x2="1530" y2="220.8" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="940" y="224.8" text-anchor="end" class="mono" font-size="9.5" fill="#6B7280">0.65</text>
+  <text x="940" y="363.6" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#DC2626">0.20</text>
+  <text x="940" y="418.0" text-anchor="end" class="mono" font-size="9.5" fill="#374151">0.00</text>
+
+  <!-- Axes -->
+  <line x1="946" y1="200" x2="946" y2="414" stroke="#374151" stroke-width="1.4"/>
+  <line x1="946" y1="414" x2="1530" y2="414" stroke="#374151" stroke-width="1.4"/>
+  <text x="918" y="188" class="t-sm">v (m/s)</text>
+  <text x="1530" y="434" text-anchor="end" class="t-sm">归一化镜头时间 u ∈ [0, 1]</text>
+
+  <!-- Curves -->
+  <polyline points="946.0,414.0 950.9,413.8 955.7,413.3 960.6,412.4 965.5,411.2 970.3,409.8 975.2,408.0 980.1,406.0 984.9,403.7 989.8,401.2 994.7,398.5 999.5,395.5 1004.4,392.4 1009.3,389.2 1014.1,385.7 1019.0,382.1 1023.9,378.4 1028.7,374.6 1033.6,370.7 1038.5,366.7 1043.3,362.6 1048.2,358.5 1053.1,354.3 1057.9,350.1 1062.8,345.8 1067.7,341.6 1072.5,337.3 1077.4,333.0 1082.3,328.8 1087.1,324.6 1092.0,320.4 1096.9,316.2 1101.7,312.2 1106.6,308.1 1111.5,304.2 1116.3,300.3 1121.2,296.6 1126.1,292.9 1130.9,289.3 1135.8,285.8 1140.7,282.5 1145.5,279.3 1150.4,276.2 1155.3,273.2 1160.1,270.4 1165.0,267.7 1169.9,265.2 1174.7,262.8 1179.6,260.6 1184.5,258.6 1189.3,256.7 1194.2,255.0 1199.1,253.4 1203.9,252.1 1208.8,250.9 1213.7,249.9 1218.5,249.0 1223.4,248.4 1228.3,247.9 1233.1,247.6 1238.0,247.6 1242.9,247.6 1247.7,247.9 1252.6,248.4 1257.5,249.0 1262.3,249.9 1267.2,250.9 1272.1,252.1 1276.9,253.4 1281.8,255.0 1286.7,256.7 1291.5,258.6 1296.4,260.6 1301.3,262.8 1306.1,265.2 1311.0,267.7 1315.9,270.4 1320.7,273.2 1325.6,276.2 1330.5,279.3 1335.3,282.5 1340.2,285.8 1345.1,289.3 1349.9,292.9 1354.8,296.6 1359.7,300.3 1364.5,304.2 1369.4,308.1 1374.3,312.2 1379.1,316.2 1384.0,320.4 1388.9,324.6 1393.7,328.8 1398.6,333.0 1403.5,337.3 1408.3,341.6 1413.2,345.8 1418.1,350.1 1422.9,354.3 1427.8,358.5 1432.7,362.6 1437.5,366.7 1442.4,370.7 1447.3,374.6 1452.1,378.4 1457.0,382.1 1461.9,385.7 1466.7,389.2 1471.6,392.4 1476.5,395.5 1481.3,398.5 1486.2,401.2 1491.1,403.7 1495.9,406.0 1500.8,408.0 1505.7,409.8 1510.5,411.2 1515.4,412.4 1520.3,413.3 1525.1,413.8 1530.0,414.0" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <polyline points="946.0,414.0 950.9,414.0 955.7,414.0 960.6,414.0 965.5,414.0 970.3,348.6 975.2,348.4 980.1,348.0 984.9,347.3 989.8,346.4 994.7,345.4 999.5,344.1 1004.4,342.6 1009.3,341.0 1014.1,339.2 1019.0,337.2 1023.9,335.2 1028.7,333.0 1033.6,330.7 1038.5,328.3 1043.3,325.8 1048.2,323.3 1053.1,320.6 1057.9,318.0 1062.8,315.2 1067.7,312.5 1072.5,309.7 1077.4,306.9 1082.3,304.1 1087.1,301.2 1092.0,298.4 1096.9,295.6 1101.7,292.9 1106.6,290.1 1111.5,287.4 1116.3,284.8 1121.2,282.2 1126.1,279.6 1130.9,277.1 1135.8,274.7 1140.7,272.3 1145.5,270.1 1150.4,267.9 1155.3,265.8 1160.1,263.8 1165.0,261.9 1169.9,260.1 1174.7,258.5 1179.6,256.9 1184.5,255.4 1189.3,254.1 1194.2,252.9 1199.1,251.8 1203.9,250.8 1208.8,249.9 1213.7,249.2 1218.5,248.6 1223.4,248.2 1228.3,247.8 1233.1,247.6 1238.0,247.6 1242.9,247.6 1247.7,247.8 1252.6,248.2 1257.5,248.6 1262.3,249.2 1267.2,249.9 1272.1,250.8 1276.9,251.8 1281.8,252.9 1286.7,254.1 1291.5,255.4 1296.4,256.9 1301.3,258.5 1306.1,260.1 1311.0,261.9 1315.9,263.8 1320.7,265.8 1325.6,267.9 1330.5,270.1 1335.3,272.3 1340.2,274.7 1345.1,277.1 1349.9,279.6 1354.8,282.2 1359.7,284.8 1364.5,287.4 1369.4,290.1 1374.3,292.9 1379.1,295.6 1384.0,298.4 1388.9,301.2 1393.7,304.1 1398.6,306.9 1403.5,309.7 1408.3,312.5 1413.2,315.2 1418.1,318.0 1422.9,320.6 1427.8,323.3 1432.7,325.8 1437.5,328.3 1442.4,330.7 1447.3,333.0 1452.1,335.2 1457.0,337.2 1461.9,339.2 1466.7,341.0 1471.6,342.6 1476.5,344.1 1481.3,345.4 1486.2,346.4 1491.1,347.3 1495.9,348.0 1500.8,348.4 1505.7,348.6 1510.5,414.0 1515.4,414.0 1520.3,414.0 1525.1,414.0 1530.0,414.0" fill="none" stroke="#D95F26" stroke-width="3"/>
+
+  <!-- Legend inside top-right -->
+  <line x1="998" y1="186" x2="1026" y2="186" stroke="#D95F26" stroke-width="3"/>
+  <text x="1032" y="190" class="t-body" font-weight="600">RollCam 分轴抬升（违约 0.0%，巡航 Jerk 0.936）</text>
+  <line x1="1334" y1="186" x2="1362" y2="186" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="1368" y="190" class="t-body">朴素规划（违约 44.28%）</text>
+
+  <!-- Tradeoff callout -->
+  <rect x="926" y="438" width="602" height="22" rx="4" fill="#FFF7ED"/>
+  <text x="936" y="453" class="t-sm" fill="#9A3412">权衡透明声明：启停边界从 0 跃迁至 0.22 m/s 引入瞬态阶跃（全帧 Jerk 76.04），由 2 帧零速确认与防反冲保持缓冲。</text>
+
+  <rect x="36" y="504" width="1528" height="418" rx="12" fill="#FAFAF8" stroke="#E5E7EB" stroke-width="1.2"/>
+  <text x="58" y="534" class="t-sec">C. 二自由度（2-DOF）机械隔振传递率与无刷云台角度灵敏度分立建模（基于 report.json 100 频点实算）</text>
+  <text x="58" y="553" class="t-sm">证据标签：OFFLINE_DYNAMICS_MODEL · 平移（硅胶垫）与角度（无刷云台）严格物理分立报告 · 底盘真实激励 PSD 待赛程二 W2 装机标定</text>
+
+  <rect x="56" y="568" width="734" height="338" rx="9" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="74" y="588" class="t-lbl">C1. 机械平移传递率 20·log10(|H_m(f)|)（40A 软垫 vs 70A 硬垫对照）</text>
+
+  <!-- Chassis excitation band highlight -->
+  <rect x="581.4" y="594" width="106.9" height="260" fill="#FEF3C7" opacity="0.72"/>
+  <text x="634.9" y="830" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#92400E">底盘激励带</text>
+  <text x="634.9" y="844" text-anchor="middle" class="mono" font-size="9.5" fill="#92400E">14–30 Hz</text>
+  <line x1="114" y1="841.6" x2="760" y2="841.6" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="106" y="845.6" text-anchor="end" class="mono" font-size="10" fill="#4B5563">-20 dB</text>
+  <line x1="114" y1="779.7" x2="760" y2="779.7" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="106" y="783.7" text-anchor="end" class="mono" font-size="10" fill="#4B5563">-10 dB</text>
+  <line x1="114" y1="717.8" x2="760" y2="717.8" stroke="#374151" stroke-width="1.3"/>
+  <text x="106" y="721.8" text-anchor="end" class="mono" font-size="10" fill="#4B5563">+0 dB</text>
+  <line x1="114" y1="655.9" x2="760" y2="655.9" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="106" y="659.9" text-anchor="end" class="mono" font-size="10" fill="#4B5563">+10 dB</text>
+  <line x1="114" y1="594.0" x2="760" y2="594.0" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="106" y="598.0" text-anchor="end" class="mono" font-size="10" fill="#4B5563">+20 dB</text>
+  <line x1="114.0" y1="594" x2="114.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="114.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">0.5</text>
+  <line x1="211.2" y1="594" x2="211.2" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="211.2" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">1</text>
+  <line x1="308.5" y1="594" x2="308.5" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="308.5" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">2</text>
+  <line x1="437.0" y1="594" x2="437.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="437.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">5</text>
+  <line x1="534.2" y1="594" x2="534.2" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="534.2" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">10</text>
+  <line x1="631.5" y1="594" x2="631.5" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="631.5" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">20</text>
+  <line x1="688.3" y1="594" x2="688.3" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="688.3" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">30</text>
+  <line x1="760.0" y1="594" x2="760.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="760.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">50</text>
+
+  <line x1="114" y1="594" x2="114" y2="854" stroke="#374151" stroke-width="1.3"/>
+  <line x1="114" y1="854" x2="760" y2="854" stroke="#374151" stroke-width="1.3"/>
+  <text x="760" y="888" text-anchor="end" class="t-sm">频率 f (Hz · 对数坐标) · 0 dB 以下为有效隔振区</text>
+
+  <!-- 70A hard ref curve -->
+  <polyline points="114.0,717.8 211.2,717.7 268.1,717.5 308.5,717.3 339.8,716.9 365.3,716.6 387.0,716.1 405.7,715.6 422.2,715.0 437.0,714.3 450.4,713.5 462.6,712.6 473.8,711.7 484.2,710.7 493.9,709.6 502.9,708.3 511.4,707.0 519.5,705.6 527.0,704.0 534.2,702.4 541.1,700.6 547.6,698.6 553.8,696.5 559.8,694.3 565.5,691.9 571.0,689.2 576.3,686.4 581.4,683.3 586.4,680.0 591.1,676.3 595.7,672.4 600.2,668.0 604.5,663.3 608.7,658.1 612.7,652.5 616.7,646.4 620.5,639.9 624.3,633.4 627.9,627.3 631.5,622.7 634.9,621.0 638.3,622.8 641.6,627.5 644.8,634.1 648.0,641.4 651.1,648.6 654.1,655.4 657.0,661.9 659.9,667.8 662.8,673.3 665.5,678.5 668.3,683.2 670.9,687.6 673.6,691.7 676.1,695.6 678.7,699.2 681.1,702.6 683.6,705.8 686.0,708.8 688.3,711.7 690.7,714.4 692.9,716.9 695.2,719.4 697.4,721.7 699.6,723.9 701.7,726.1 703.8,728.1 705.9,730.0 707.9,731.9 710.0,733.6 712.0,735.3 713.9,736.9 715.9,738.5 717.8,739.9 719.6,741.4 721.5,742.7 723.3,744.0 725.1,745.2 726.9,746.4 728.7,747.5 730.4,748.6 732.2,749.6 733.9,750.6 735.5,751.5 737.2,752.4 738.8,753.2 740.5,754.0 742.1,754.7 743.7,755.4 745.2,756.1 746.8,756.7 748.3,757.3 749.8,757.8 751.3,758.3 752.8,758.8 754.3,759.2 755.7,759.5 757.2,759.9 758.6,760.2 760.0,760.4" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <!-- 40A soft curve -->
+  <polyline points="114.0,717.7 211.2,717.2 268.1,716.4 308.5,715.4 339.8,713.9 365.3,712.2 387.0,710.0 405.7,707.5 422.2,704.4 437.0,700.9 450.4,696.8 462.6,692.1 473.8,686.7 484.2,680.6 493.9,673.7 502.9,666.2 511.4,659.1 519.5,653.8 527.0,652.8 534.2,657.1 541.1,665.0 547.6,674.4 553.8,683.8 559.8,692.6 565.5,700.7 571.0,708.0 576.3,714.7 581.4,720.8 586.4,726.5 591.1,731.6 595.7,736.4 600.2,740.9 604.5,745.1 608.7,749.0 612.7,752.6 616.7,756.1 620.5,759.3 624.3,762.4 627.9,765.3 631.5,768.0 634.9,770.6 638.3,773.1 641.6,775.5 644.8,777.7 648.0,779.8 651.1,781.9 654.1,783.8 657.0,785.6 659.9,787.4 662.8,789.1 665.5,790.7 668.3,792.2 670.9,793.7 673.6,795.1 676.1,796.4 678.7,797.7 681.1,798.9 683.6,800.1 686.0,801.2 688.3,802.2 690.7,803.2 692.9,804.2 695.2,805.0 697.4,805.9 699.6,806.7 701.7,807.5 703.8,808.2 705.9,808.8 707.9,809.5 710.0,810.1 712.0,810.6 713.9,811.1 715.9,811.6 717.8,812.0 719.6,812.4 721.5,812.7 723.3,813.0 725.1,813.3 726.9,813.5 728.7,813.7 730.4,813.9 732.2,814.0 733.9,814.1 735.5,814.1 737.2,814.2 738.8,814.1 740.5,814.1 742.1,813.9 743.7,813.8 745.2,813.6 746.8,813.4 748.3,813.1 749.8,812.8 751.3,812.5 752.8,812.1 754.3,811.7 755.7,811.2 757.2,810.7 758.6,810.2 760.0,809.6" fill="none" stroke="#0F766E" stroke-width="3"/>
+
+  <!-- Peak labels -->
+  <text x="517.8" y="642.8" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#0F766E">40A fn1=9.55Hz</text>
+  <text x="635.5" y="608.0" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#DC2626">70A fn1=20.59Hz（共振放大）</text>
+
+  <!-- Legend box C1 -->
+  <rect x="124" y="772" width="332" height="72" rx="6" fill="#FFFFFF" fill-opacity="0.93" stroke="#E5E7EB"/>
+  <line x1="136" y1="792" x2="164" y2="792" stroke="#0F766E" stroke-width="3"/>
+  <text x="172" y="796" class="t-body" font-weight="600" fill="#0F766E">40A 软垫：轮式 +6.88 dB / 四足 +3.39 dB</text>
+  <text x="172" y="811" class="t-sm">静沉 2.79 mm · m1=0.24 kg, m2=0.35 kg</text>
+  <line x1="136" y1="829" x2="164" y2="829" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <text x="172" y="833" class="t-body" font-weight="600" fill="#B91C1C">70A 硬垫：轮式 -11.00 dB / 四足 -10.30 dB</text>
+
+  <rect x="810" y="568" width="734" height="338" rx="9" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="828" y="588" class="t-lbl">C2. 三轴无刷云台角度闭环灵敏度 20·log10(|S_θ(f)|)（带宽 20 Hz · 延迟 6 ms）</text>
+
+  <!-- Attitude disturbance band 2 - 7 Hz -->
+  <rect x="1066.5" y="594" width="175.7" height="260" fill="#DBEAFE" opacity="0.65"/>
+  <text x="1154.3" y="612" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#1E40AF">姿态扰动主带</text>
+  <text x="1154.3" y="626" text-anchor="middle" class="mono" font-size="9.5" fill="#1E40AF">2–7 Hz</text>
+  <line x1="872" y1="840.3" x2="1518" y2="840.3" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="864" y="844.3" text-anchor="end" class="mono" font-size="10" fill="#4B5563">-30 dB</text>
+  <line x1="872" y1="771.9" x2="1518" y2="771.9" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="864" y="775.9" text-anchor="end" class="mono" font-size="10" fill="#4B5563">-20 dB</text>
+  <line x1="872" y1="703.5" x2="1518" y2="703.5" stroke="#E5E7EB" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="864" y="707.5" text-anchor="end" class="mono" font-size="10" fill="#4B5563">-10 dB</text>
+  <line x1="872" y1="635.1" x2="1518" y2="635.1" stroke="#374151" stroke-width="1.3"/>
+  <text x="864" y="639.1" text-anchor="end" class="mono" font-size="10" fill="#4B5563">+0 dB</text>
+  <line x1="872.0" y1="594" x2="872.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="872.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">0.5</text>
+  <line x1="969.2" y1="594" x2="969.2" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="969.2" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">1</text>
+  <line x1="1066.5" y1="594" x2="1066.5" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1066.5" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">2</text>
+  <line x1="1195.0" y1="594" x2="1195.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1195.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">5</text>
+  <line x1="1292.2" y1="594" x2="1292.2" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1292.2" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">10</text>
+  <line x1="1389.5" y1="594" x2="1389.5" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1389.5" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">20</text>
+  <line x1="1446.3" y1="594" x2="1446.3" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1446.3" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">30</text>
+  <line x1="1518.0" y1="594" x2="1518.0" y2="854" stroke="#F3F4F6" stroke-width="0.9"/>
+  <text x="1518.0" y="870" text-anchor="middle" class="mono" font-size="10" fill="#4B5563">50</text>
+
+  <line x1="872" y1="594" x2="872" y2="854" stroke="#374151" stroke-width="1.3"/>
+  <line x1="872" y1="854" x2="1518" y2="854" stroke="#374151" stroke-width="1.3"/>
+  <text x="1518" y="888" text-anchor="end" class="t-sm">频率 f (Hz · 对数坐标) · 越负代表角度抖动抑制越强</text>
+
+  <polyline points="872.0,826.3 969.2,826.2 1026.1,825.8 1066.5,824.5 1097.8,822.1 1123.3,818.2 1145.0,812.6 1163.7,805.7 1180.2,797.9 1195.0,789.6 1208.4,781.1 1220.6,772.7 1231.8,764.5 1242.2,756.6 1251.9,749.0 1260.9,741.8 1269.4,734.8 1277.5,728.2 1285.0,721.8 1292.2,715.7 1299.1,709.9 1305.6,704.2 1311.8,698.7 1317.8,693.4 1323.5,688.3 1329.0,683.3 1334.3,678.4 1339.4,673.6 1344.4,669.0 1349.1,664.4 1353.7,659.8 1358.2,655.4 1362.5,650.9 1366.7,646.5 1370.7,642.2 1374.7,637.8 1378.5,633.4 1382.3,629.0 1385.9,624.6 1389.5,620.1 1392.9,615.6 1396.3,611.0 1399.6,606.3 1402.8,601.5 1406.0,596.5 1409.1,594.0 1412.1,594.0 1415.0,594.0 1417.9,594.0 1420.8,594.0 1423.5,594.0 1426.3,594.0 1428.9,594.0 1431.6,594.0 1434.1,594.0 1436.7,594.0 1439.1,594.0 1441.6,594.0 1444.0,594.0 1446.3,594.0 1448.7,594.0 1450.9,594.0 1453.2,594.0 1455.4,594.0 1457.6,594.0 1459.7,594.0 1461.8,594.0 1463.9,594.0 1465.9,594.0 1468.0,594.0 1470.0,594.0 1471.9,594.0 1473.9,594.0 1475.8,594.0 1477.6,594.0 1479.5,594.0 1481.3,594.0 1483.1,594.0 1484.9,594.0 1486.7,594.0 1488.4,594.0 1490.2,594.0 1491.9,594.0 1493.5,594.0 1495.2,594.0 1496.8,594.0 1498.5,594.0 1500.1,594.0 1501.7,594.0 1503.2,594.0 1504.8,594.0 1506.3,595.2 1507.8,596.7 1509.3,598.0 1510.8,599.4 1512.3,600.7 1513.7,601.9 1515.2,603.1 1516.6,604.3 1518.0,605.4" fill="none" stroke="#1D4ED8" stroke-width="3"/>
+
+  <!-- Summary Card inside C2 -->
+  <rect x="1166" y="758" width="338" height="84" rx="7" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1180" y="780" class="t-lbl" fill="#1E3A8A">角度稳定建模抑制（与平移分立）</text>
+  <text x="1180" y="800" class="t-body" fill="#1E3A8A">• 轮双足（2/4/6 Hz）：衰减 <tspan font-weight="700">25.19 dB</tspan>（残差 5.5%）</text>
+  <text x="1180" y="819" class="t-body" fill="#1E3A8A">• 四足步态（3/5/7 Hz）：衰减 <tspan font-weight="700">22.47 dB</tspan>（残差 7.5%）</text>
+  <text x="1180" y="835" class="t-sm" fill="#1D4ED8">噪声底 0.04 · 真实底盘 PSD 于赛程二 W2 补测</text>
+
+  <!-- Footer -->
+  <text x="36" y="952" class="t-sm">数据来源：workspace/ros2_mcp/benchmarks/report.json (isolation_2dof) &amp; rollcam_config.json · 严禁将模型抑制值宣称为物理真机实测结果</text>
+  <text x="1564" y="952" text-anchor="end" class="mono" font-size="10.5" fill="#6B7280">RollCam · Fig 2/3</text>
+</svg>

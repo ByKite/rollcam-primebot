@@ -1,0 +1,341 @@
+{
+  "config_version": "2.0.0",
+  "rounding_rule": "half_up",
+  "control_hz_default": 50,
+  "offline_regression_hz": [
+    25,
+    50,
+    100
+  ],
+  "hardware_publish_hz_range": [
+    50,
+    100
+  ],
+  "deadzone": {
+    "linear_min_mps": 0.2,
+    "linear_safe_floor_mps": 0.22,
+    "angular_min_radps": 0.2,
+    "angular_safe_floor_radps": 0.22
+  },
+  "limits": {
+    "studio_max_linear_mps": 0.65,
+    "studio_max_angular_radps": 0.95,
+    "min_action_interval_ms": 500,
+    "max_watchdog_ms": 1000,
+    "zero_confirm_frames": 2,
+    "reversal_hold_frames": 4
+  },
+  "corridor_margin_m": 0.28,
+  "vertical_clearance_margin_m": 0.08,
+  "dolly_out_search_steps": 100,
+  "neck_light_delta_threshold": 5,
+  "robots": {
+    "t1_pro": {
+      "chassis_radius_m": 0.25,
+      "quad_body_height_m": 0.46,
+      "gimbal_top_offset_m": 0.04,
+      "quad_envelope_top_m": 0.5,
+      "camera_optical_offset_m": 0.02,
+      "biped_min_height_m": 0.54,
+      "biped_max_height_m": 1.0,
+      "default_height_m": 0.78,
+      "priority": 35,
+      "priority_range": [
+        20,
+        59
+      ],
+      "imu_topic": "/aima/hal/imu/torso/state",
+      "neck_light_supported": true,
+      "ext_12v_supported": true,
+      "touch_sensors": [
+        {
+          "sensor_id": 1,
+          "region": "back"
+        },
+        {
+          "sensor_id": 2,
+          "region": "chest"
+        }
+      ]
+    },
+    "q1": {
+      "chassis_radius_m": 0.24,
+      "fixed_height_m": 0.88,
+      "priority": 35,
+      "priority_range": [
+        20,
+        39
+      ],
+      "default_walk_action": 1002,
+      "optional_walk_action": 1011,
+      "imu_topic": "/aima/hal/imu/state",
+      "neck_light_supported": false,
+      "ext_12v_supported": true,
+      "touch_sensors": [
+        {
+          "sensor_id": 1,
+          "region": "head"
+        }
+      ]
+    }
+  },
+  "studio_scenes": {
+    "default": "desk_62",
+    "room": {
+      "x": [
+        -2.6,
+        2.6
+      ],
+      "y": [
+        -2.25,
+        2.25
+      ]
+    },
+    "entry_y_m": 0.05,
+    "exit_y_m": 1.02,
+    "desk_62": {
+      "table_top": {
+        "x": [
+          -0.76,
+          0.76
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0.62,
+          0.68
+        ]
+      },
+      "left_leg": {
+        "x": [
+          -0.76,
+          -0.64
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0,
+          0.62
+        ]
+      },
+      "right_leg": {
+        "x": [
+          0.64,
+          0.76
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0,
+          0.62
+        ]
+      }
+    },
+    "desk_42": {
+      "table_top": {
+        "x": [
+          -0.76,
+          0.76
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0.42,
+          0.48
+        ]
+      },
+      "left_leg": {
+        "x": [
+          -0.76,
+          -0.64
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0,
+          0.42
+        ]
+      },
+      "right_leg": {
+        "x": [
+          0.64,
+          0.76
+        ],
+        "y": [
+          -0.45,
+          0.45
+        ],
+        "z": [
+          0,
+          0.42
+        ]
+      }
+    },
+    "targets": {
+      "coffee_cup": [
+        0.0,
+        0.16,
+        0.78
+      ],
+      "pour_over_kettle": [
+        0.22,
+        0.08,
+        0.8
+      ],
+      "barista_hand": [
+        -0.14,
+        -0.02,
+        0.86
+      ],
+      "table_underside": [
+        0.0,
+        0.0,
+        0.54
+      ],
+      "craft_bench": [
+        0.28,
+        -0.05,
+        0.86
+      ],
+      "studio_center": [
+        0.0,
+        0.0,
+        0.85
+      ]
+    }
+  },
+  "isolation_2dof": {
+    "m1_kg": 0.24,
+    "m2_kg": 0.35,
+    "candidates": {
+      "40A_soft": {
+        "k1_n_m": 2200,
+        "zeta1": 0.17,
+        "k2_n_m": 22000,
+        "zeta2": 0.08
+      },
+      "70A_hard_ref": {
+        "k1_n_m": 12000,
+        "zeta1": 0.12,
+        "k2_n_m": 22000,
+        "zeta2": 0.08
+      }
+    },
+    "gimbal_angular": {
+      "bandwidth_hz": 20.0,
+      "zeta": 0.707,
+      "delay_s": 0.006,
+      "noise_floor": 0.04
+    },
+    "translation_spectra_hz_power": {
+      "wheel": [
+        [
+          16,
+          0.35
+        ],
+        [
+          22,
+          0.45
+        ],
+        [
+          30,
+          0.2
+        ]
+      ],
+      "quad": [
+        [
+          14,
+          0.42
+        ],
+        [
+          19,
+          0.38
+        ],
+        [
+          28,
+          0.2
+        ]
+      ]
+    },
+    "angular_spectra_hz_power": {
+      "wheel": [
+        [
+          2,
+          0.55
+        ],
+        [
+          4,
+          0.35
+        ],
+        [
+          6,
+          0.1
+        ]
+      ],
+      "quad": [
+        [
+          3,
+          0.45
+        ],
+        [
+          5,
+          0.4
+        ],
+        [
+          7,
+          0.15
+        ]
+      ]
+    },
+    "evidence_tag": "OFFLINE_DYNAMICS_MODEL"
+  },
+  "safety": {
+    "imu_warn_rad_s": 0.35,
+    "tilt_estop_deg": 22.0,
+    "xt30_overcurrent_a": 4.5,
+    "low_battery_pct": 15.0,
+    "asr_min_confidence": 0.72
+  },
+  "monte_carlo": {
+    "seed": 20261214,
+    "trials_per_scenario": 200,
+    "slip": [
+      0.0,
+      0.18
+    ],
+    "delay_ms": [
+      20,
+      80
+    ],
+    "lag_ms": [
+      30,
+      70
+    ],
+    "odometry_sigma_m": 0.002,
+    "odometry_sigma_rad": 0.002
+  },
+  "planner": {
+    "orbit_radius_m": 1.46,
+    "dolly_near_m": 1.14,
+    "dolly_far_m": 1.68,
+    "follow_start": [
+      -1.05,
+      1.18
+    ],
+    "follow_end": [
+      1.06,
+      1.12
+    ],
+    "approach_y_m": 1.56
+  }
+}

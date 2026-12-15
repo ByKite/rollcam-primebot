@@ -1,0 +1,509 @@
+{
+  "sdk_pins": {
+    "t1_pro": "QyroTech/qyro-t1-sdk@1e5f857369ba06f3bb13def83c9b7b9a67e58d9c",
+    "q1": "QyroTech/qyro-q1-sdk@bd4899a5851ec0614db4daca36850bc8d792313e"
+  },
+  "interfaces": {
+    "SetMcInputSource": {
+      "endpoint": "/aimdk_5Fmsgs/srv/SetMcInputSource",
+      "type": "aimdk_msgs/srv/SetMcInputSource",
+      "request": {
+        "request": "CommonRequest",
+        "action": "McInputAction",
+        "input_source": "McInputSource"
+      },
+      "response": {
+        "response": "CommonTaskResponse"
+      }
+    },
+    "GetCurrentInputSource": {
+      "endpoint": "/aimdk_5Fmsgs/srv/GetCurrentInputSource",
+      "type": "aimdk_msgs/srv/GetCurrentInputSource",
+      "request": {
+        "request": "CommonRequest"
+      },
+      "response": {
+        "response": "CommonTaskResponse",
+        "input_source": "McInputSource"
+      }
+    },
+    "SetMcAction": {
+      "endpoint": "/aimdk_5Fmsgs/srv/SetMcAction",
+      "type": "aimdk_msgs/srv/SetMcAction",
+      "request": {
+        "header": "RequestHeader",
+        "source": "string",
+        "command": "McActionCommand"
+      },
+      "response": {
+        "response": "CommonTaskResponse"
+      }
+    },
+    "GetMcAction": {
+      "endpoint": "/aimdk_5Fmsgs/srv/GetMcAction",
+      "type": "aimdk_msgs/srv/GetMcAction",
+      "request": {
+        "request": "CommonRequest"
+      },
+      "response": {
+        "header": "ResponseHeader",
+        "info": "McActionInfo"
+      }
+    },
+    "McLocomotionVelocity": {
+      "endpoint": "/aima/mc/locomotion/velocity",
+      "type": "aimdk_msgs/msg/McLocomotionVelocity",
+      "fields": {
+        "header": "MessageHeader",
+        "source": "string",
+        "forward_velocity": "float64",
+        "lateral_velocity": "float64",
+        "angular_velocity": "float64",
+        "pitch_velocity": "float64",
+        "level": "float64"
+      }
+    },
+    "SetExt12vPower": {
+      "endpoint": "/aimdk_5Fmsgs/srv/SetExt12vPower",
+      "type": "aimdk_msgs/srv/SetExt12vPower",
+      "request": {
+        "request": "CommonRequest",
+        "enable": "bool"
+      },
+      "response": {
+        "header": "CommonResponse"
+      }
+    },
+    "SetNeckLight": {
+      "endpoint": "/aimdk_5Fmsgs/srv/SetNeckLight",
+      "type": "aimdk_msgs/srv/SetNeckLight",
+      "request": {
+        "request": "CommonRequest",
+        "enable": "bool",
+        "brightness": "uint8"
+      },
+      "response": {
+        "header": "CommonResponse"
+      }
+    },
+    "LedStripCommand": {
+      "endpoint": "/aimdk_5Fmsgs/srv/LedStripCommand",
+      "type": "aimdk_msgs/srv/LedStripCommand",
+      "request": {
+        "request": "CommonRequest",
+        "led_strip_mode": "uint8",
+        "r": "uint8",
+        "g": "uint8",
+        "b": "uint8",
+        "period": "uint16"
+      },
+      "response": {
+        "header": "CommonResponse"
+      }
+    },
+    "TouchState": {
+      "endpoint": "/aima/hal/touch/state",
+      "type": "aimdk_msgs/msg/TouchState",
+      "fields": {
+        "header": "MessageHeader",
+        "sensor_id": "uint8",
+        "event_type": "uint8"
+      }
+    },
+    "AsrResult": {
+      "endpoint": "/aima/agent/asr_result",
+      "type": "aimdk_msgs/msg/AsrResult",
+      "fields": {
+        "header": "MessageHeader",
+        "text": "string",
+        "event_id": "string",
+        "is_final": "bool",
+        "confidence": "float32",
+        "language": "string"
+      }
+    },
+    "PlayTts": {
+      "endpoint": "/aimdk_5Fmsgs/srv/PlayTts",
+      "type": "aimdk_msgs/srv/PlayTts",
+      "request": {
+        "header": "CommonRequest",
+        "tts_req": "PlayTtsRequest"
+      },
+      "response": {
+        "header": "CommonResponse",
+        "tts_resp": "PlayTtsResponse"
+      }
+    },
+    "CaptureJpegImage": {
+      "endpoint": "/aima/hal/camera/CaptureJpegImage",
+      "type": "aimdk_msgs/srv/CaptureJpegImage",
+      "request": {
+        "request": "CommonRequest",
+        "camera_id": "string",
+        "timeout_ms": "uint32"
+      },
+      "response": {
+        "response": "CommonResponse",
+        "jpeg": "JpegImage"
+      }
+    },
+    "Imu": {
+      "endpoint": {
+        "t1_pro": "/aima/hal/imu/torso/state",
+        "q1": "/aima/hal/imu/state"
+      },
+      "type": "sensor_msgs/msg/Imu",
+      "fields": {
+        "header": "std_msgs/Header",
+        "orientation": "geometry_msgs/Quaternion",
+        "orientation_covariance": "float64[9]",
+        "angular_velocity": "geometry_msgs/Vector3",
+        "angular_velocity_covariance": "float64[9]",
+        "linear_acceleration": "geometry_msgs/Vector3",
+        "linear_acceleration_covariance": "float64[9]"
+      }
+    }
+  },
+  "types": {
+    "builtin_interfaces/Time": {
+      "sec": "int32",
+      "nanosec": "uint32"
+    },
+    "std_msgs/Header": {
+      "stamp": "builtin_interfaces/Time",
+      "frame_id": "string"
+    },
+    "geometry_msgs/Quaternion": {
+      "x": "float64",
+      "y": "float64",
+      "z": "float64",
+      "w": "float64"
+    },
+    "geometry_msgs/Vector3": {
+      "x": "float64",
+      "y": "float64",
+      "z": "float64"
+    },
+    "RequestHeader": {
+      "stamp": "builtin_interfaces/Time"
+    },
+    "CommonRequest": {
+      "header": "RequestHeader"
+    },
+    "McInputAction": {
+      "value": "int32"
+    },
+    "McInputSource": {
+      "name": "string",
+      "priority": "int32",
+      "timeout": "int32"
+    },
+    "ResponseHeader": {
+      "stamp": "builtin_interfaces/Time",
+      "code": "int64"
+    },
+    "CommonState": {
+      "value": "int32",
+      "reason": "uint32"
+    },
+    "CommonTaskResponse": {
+      "header": "ResponseHeader",
+      "task_id": "uint64",
+      "state": "CommonState"
+    },
+    "McAction": {
+      "value": "int32"
+    },
+    "McActionCommand": {
+      "action": "McAction",
+      "action_desc": "string"
+    },
+    "McActionStatus": {
+      "value": "int32"
+    },
+    "McActionInfo": {
+      "current_action": "McAction",
+      "source": "string",
+      "action_desc": "string",
+      "status": "McActionStatus",
+      "switch_ready": "bool"
+    },
+    "MessageHeader": {
+      "stamp": "builtin_interfaces/Time",
+      "frame_id": "string",
+      "sequence": "uint32",
+      "meas_stamp": "builtin_interfaces/Time"
+    },
+    "CommonResponse": {
+      "header": "ResponseHeader",
+      "status": "CommonState",
+      "message": "string"
+    },
+    "TtsPriorityLevel": {
+      "value": "uint8"
+    },
+    "PlayTtsRequest": {
+      "text": "string",
+      "priority_level": "TtsPriorityLevel",
+      "priority_weight": "uint32",
+      "domain": "string",
+      "trace_id": "string",
+      "is_interrupted": "bool"
+    },
+    "PlayTtsResponse": {
+      "text": "string",
+      "priority_level": "TtsPriorityLevel",
+      "priority_weight": "uint32",
+      "domain": "string",
+      "trace_id": "string",
+      "is_success": "bool",
+      "error_message": "string",
+      "estimated_duration": "uint32"
+    },
+    "JpegImage": {
+      "camera_id": "string",
+      "device": "string",
+      "width": "uint32",
+      "height": "uint32",
+      "framerate": "uint32",
+      "exposure": "uint32",
+      "gain": "uint32",
+      "image": "sensor_msgs/CompressedImage"
+    },
+    "sensor_msgs/CompressedImage": {
+      "header": "std_msgs/Header",
+      "format": "string",
+      "data": "uint8[]"
+    }
+  },
+  "enums": {
+    "McInputAction": {
+      "INPUTACTION_ADD": 1001,
+      "INPUTACTION_MODIFY": 1002,
+      "INPUTACTION_DELETE": 1003,
+      "INPUTACTION_ENABLE": 2001,
+      "INPUTACTION_DISABLE": 2002
+    },
+    "CommonState": {
+      "UNKNOWN": 0,
+      "SUCCESS": 1,
+      "FAILURE": 2,
+      "ABORTED": 3,
+      "TIMEOUT": 4,
+      "INVALID": 5,
+      "IN_MANUAL": 6,
+      "NOT_READY": 100,
+      "PENDING": 200,
+      "CREATED": 300,
+      "RUNNING": 400,
+      "REASON_SUCCESS": 0,
+      "REASON_OPENBOX": 1,
+      "REASON_STARTUP_CHECK": 2,
+      "REASON_SHUTDOWN": 3,
+      "REASON_FROM": 4,
+      "REASON_LOW_BATTERY": 5,
+      "REASON_CHARGE": 6,
+      "REASON_NO_WHITELIST": 7,
+      "REASON_HDS": 8,
+      "REASON_ACTION": 9,
+      "REASON_OBSTACLE_FORWARD": 10,
+      "REASON_OBSTACLE_BACK": 11,
+      "REASON_OBSTACLE_LEFT": 12,
+      "REASON_OBSTACLE_RIGHT": 13,
+      "REASON_OBSTACLE_UP": 14,
+      "REASON_TASK_RUNNING": 15,
+      "REASON_TARGET_STATE": 16,
+      "REASON_NOT_FOUND": 17,
+      "REASON_NO_SKILL_LIST": 18,
+      "REASON_FORM_MIS_MATCH": 19,
+      "REASON_ACTION_NOT_MATCH": 20,
+      "REASON_ACTION_BLACKLISTED": 21,
+      "REASON_NO_TRANSFER_PATH": 22,
+      "REASON_NO_ELIGIBLE_SKILL": 23,
+      "REASON_INDOOR_WHOLE_BODY": 24,
+      "REASON_ENGINE_NOT_READY": 25,
+      "REASON_NOT_SUPPORTED": 26,
+      "REASON_STAND_UP_IN_PROGRESS": 27,
+      "REASON_NOT_INTERRUPTIBLE": 28,
+      "REASON_INTERRUPT_INVALID": 29,
+      "REASON_TRANSFORM_CONDITION": 30
+    },
+    "McAction": {
+      "PASSIVE_DEFAULT": 1,
+      "DAMPING_DEFAULT": 2,
+      "QUAD_LIE_DOWN": 3,
+      "QUADRUPED_TO_BIPED": 10,
+      "QUADRUPED_TO_BIPED_ROTATE": 11,
+      "QUADRUPED_TO_BIPED_FRONTFLIP": 12,
+      "BIPED_TO_QUADRUPED": 20,
+      "BIPED_TO_QUADRUPED_ROTATE": 21,
+      "BIPED_TO_QUADRUPED_FRONTFLIP": 22,
+      "QUADRUPED_RECOVERY": 100,
+      "QUADRUPED_STAND_DEFAULT": 101,
+      "QUADRUPED_LOCOMOTION_DEFAULT": 102,
+      "QUADRUPED_LOCOMOTION_RUN": 112,
+      "QUADRUPED_LOCOMOTION_TERRAIN": 103,
+      "QUADRUPED_LOCOMOTION_BIONIC": 104,
+      "QUADRUPED_LOCOMOTION_FRONTFLIP": 105,
+      "QUADRUPED_LOCOMOTION_BACKFLIP": 106,
+      "QUADRUPED_LOCOMOTION_HANDSHAKE": 107,
+      "QUADRUPED_LOCOMOTION_SIT": 108,
+      "QUADRUPED_LOCOMOTION_DANCE": 109,
+      "QUADRUPED_GET_DOWN_DEFAULT": 110,
+      "QUADRUPED_SIT_DOWN_DEFAULT": 111,
+      "QUADRUPED_LOCOMOTION_PRIDE": 113,
+      "QUADRUPED_LOCOMOTION_PLEASURE": 114,
+      "QUADRUPED_READY_STAND_DEFAULT": 115,
+      "QUADRUPED_LOCOMOTION_JUMP": 116,
+      "QUADRUPED_LOCOMOTION_STRETCH": 117,
+      "QUADRUPED_PUSH_UP": 118,
+      "QUADRUPED_MIMIC": 119,
+      "QUADRUPED_CROUCH_DEFAULT": 120,
+      "QUADRUPED_LOCOMOTION_STEP": 121,
+      "BIPED_RECOVERY": 200,
+      "BIPED_STAND_DEFAULT": 201,
+      "BIPED_LOCOMOTION_DEFAULT": 202,
+      "BIPED_LOCOMOTION_TERRAIN": 203,
+      "BIPED_LOCOMOTION_ROTATE_LOCAL": 204,
+      "BIPED_LOCOMOTION_MOONWALK": 206,
+      "BIPED_LOCOMOTION_RUN": 207,
+      "BIPED_MIMIC": 208,
+      "BIPED_LOCOMOTION_WBC": 300,
+      "BIPED_LOCOMOTION_ANIMATION": 301,
+      "BIPED_RECORD_UPPER": 302,
+      "BIPED_GIMBAL": 303,
+      "BIPED_NPZ_MIMIC": 304,
+      "STORE_DEFAULT": 1001,
+      "BIPED_WALK_RUN": 1002,
+      "MIMIC": 1003,
+      "MIMIC_LINKCRAFT": 1004,
+      "BIPED_WHOLE_BODY_CTRL": 1005,
+      "MIMIC_OPENSOURCE": 1006,
+      "STAND_UP": 1007,
+      "LYING_DEFAULT": 1008,
+      "LIE_FACE_DOWN": 1009,
+      "LIE_FACE_UP": 1010,
+      "BIPED_QUIET_WALK": 1011,
+      "BIPED_BLIND_TERRAIN": 1012,
+      "BIPED_SIT_DOWN": 1013,
+      "BIPED_CUSTOM_UPPER": 1014,
+      "BIPED_RUN": 1015,
+      "BIPED_TAKE_SEAT": 1016,
+      "BIPED_LEAVE_SEAT": 1017
+    },
+    "McActionStatus": {
+      "IDLE": 0,
+      "RUNNING": 100,
+      "TRANSITION": 200
+    },
+    "LedStripCommand": {
+      "LED_ALL_OFF": 0,
+      "LED_GREEN_FLOW": 1,
+      "LED_RAINBOW": 2,
+      "LED_DANCING": 3,
+      "LED_TWINKLE": 4,
+      "LED_TAIL_INCREASE": 5,
+      "LED_TAIL_DECREASE": 6,
+      "LED_FOUR_TO_TWO_LEGS": 7,
+      "LED_TWO_TO_FOUR_LEGS": 8,
+      "LED_START_UP": 9,
+      "LED_DISPLAY_CHARGING": 10,
+      "LED_DISPLAY_FAULT": 11,
+      "LED_DISPLAY_25_LOW_BATTERY": 12,
+      "LED_DISPLAY_15_LOW_BATTERY": 13,
+      "LED_DISPLAY_POWER_OFF": 14,
+      "LED_DISPLAY_POWER_ON": 15,
+      "LED_WHITE_FLOW": 16,
+      "LED_WHITE_ON": 17,
+      "LED_DISPLAY_25_LOW_TRANSFORM": 18,
+      "LED_DISPLAY_15_LOW_TRANSFORM": 19,
+      "LED_WHITE_BREATH": 20,
+      "LED_CUSTOM_BREATH": 254,
+      "LED_CUSTOM_BLINK": 255
+    },
+    "TouchState": {
+      "TOUCH_EVENT_NONE": 0,
+      "TOUCH_EVENT_SINGLE_CLICK": 1,
+      "TOUCH_EVENT_DOUBLE_CLICK": 2,
+      "TOUCH_EVENT_TRIPLE_CLICK": 3,
+      "TOUCH_EVENT_QUADRUPLE_CLICK": 4,
+      "TOUCH_EVENT_QUINTUPLE_CLICK": 5,
+      "TOUCH_EVENT_SEXTUPLE_CLICK": 6,
+      "TOUCH_EVENT_MULTI_CLICK": 7,
+      "TOUCH_EVENT_SLIDE_LEFT": 8,
+      "TOUCH_EVENT_SLIDE_RIGHT": 9
+    },
+    "TtsPriorityLevel": {
+      "UNKNOWN": 0,
+      "BACKGROUND_L1": 1,
+      "SERVICE_L2": 2,
+      "MISSION_L4": 4,
+      "INTERACTION_L6": 6,
+      "WARNING_L8": 8,
+      "SAFETY_L10": 10
+    },
+    "Q1McAction": {
+      "PASSIVE_DEFAULT": 1,
+      "DAMPING_DEFAULT": 2,
+      "QUAD_LIE_DOWN": 3,
+      "QUADRUPED_TO_BIPED": 10,
+      "QUADRUPED_TO_BIPED_ROTATE": 11,
+      "QUADRUPED_TO_BIPED_FRONTFLIP": 12,
+      "BIPED_TO_QUADRUPED": 20,
+      "BIPED_TO_QUADRUPED_ROTATE": 21,
+      "BIPED_TO_QUADRUPED_FRONTFLIP": 22,
+      "QUADRUPED_RECOVERY": 100,
+      "QUADRUPED_STAND_DEFAULT": 101,
+      "QUADRUPED_LOCOMOTION_DEFAULT": 102,
+      "QUADRUPED_LOCOMOTION_RUN": 112,
+      "QUADRUPED_LOCOMOTION_TERRAIN": 103,
+      "QUADRUPED_LOCOMOTION_BIONIC": 104,
+      "QUADRUPED_LOCOMOTION_FRONTFLIP": 105,
+      "QUADRUPED_LOCOMOTION_BACKFLIP": 106,
+      "QUADRUPED_LOCOMOTION_HANDSHAKE": 107,
+      "QUADRUPED_LOCOMOTION_SIT": 108,
+      "QUADRUPED_LOCOMOTION_DANCE": 109,
+      "QUADRUPED_GET_DOWN_DEFAULT": 110,
+      "QUADRUPED_SIT_DOWN_DEFAULT": 111,
+      "QUADRUPED_LOCOMOTION_PRIDE": 113,
+      "QUADRUPED_LOCOMOTION_PLEASURE": 114,
+      "QUADRUPED_READY_STAND_DEFAULT": 115,
+      "QUADRUPED_LOCOMOTION_JUMP": 116,
+      "QUADRUPED_LOCOMOTION_STRETCH": 117,
+      "QUADRUPED_PUSH_UP": 118,
+      "QUADRUPED_MIMIC": 119,
+      "QUADRUPED_CROUCH_DEFAULT": 120,
+      "QUADRUPED_LOCOMOTION_STEP": 121,
+      "BIPED_RECOVERY": 200,
+      "BIPED_STAND_DEFAULT": 201,
+      "BIPED_LOCOMOTION_DEFAULT": 202,
+      "BIPED_LOCOMOTION_TERRAIN": 203,
+      "BIPED_LOCOMOTION_MOONWALK": 206,
+      "BIPED_LOCOMOTION_RUN": 207,
+      "BIPED_MIMIC": 208,
+      "BIPED_LOCOMOTION_WBC": 300,
+      "BIPED_LOCOMOTION_ANIMATION": 301,
+      "BIPED_RECORD_UPPER": 302,
+      "BIPED_GIMBAL": 303,
+      "STORE_DEFAULT": 1001,
+      "BIPED_WALK_RUN": 1002,
+      "MIMIC": 1003,
+      "MIMIC_LINKCRAFT": 1004,
+      "BIPED_WHOLE_BODY_CTRL": 1005,
+      "MIMIC_OPENSOURCE": 1006,
+      "STAND_UP": 1007,
+      "LYING_DEFAULT": 1008,
+      "LIE_FACE_DOWN": 1009,
+      "LIE_FACE_UP": 1010,
+      "BIPED_QUIET_WALK": 1011,
+      "BIPED_BLIND_TERRAIN": 1012,
+      "BIPED_SIT_DOWN": 1013,
+      "BIPED_CUSTOM_UPPER": 1014,
+      "BIPED_RUN": 1015,
+      "BIPED_TAKE_SEAT": 1016,
+      "BIPED_LEAVE_SEAT": 1017,
+      "MIMIC_V2": 1018,
+      "MIMIC_OPENSOURCE_V2": 1019
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rollcam-director"
+version = "1.0.0"
+description = "Natural-language cinematic camera compiler, Minimum-Jerk deadzone-safe trajectory planner, and ROS2/MCP bridge for PrimeBot T1 Pro & Q1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rollcam-mcp = "rollcam_director.mcp_server:main"
+rollcam-bench = "benchmarks.run_benchmark:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
